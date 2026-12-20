@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>M1 · Leer el montón: el contrato que acaba y la consulta preliminar</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">M1 · Leer el montón: el contrato que acaba y la
+consulta preliminar</h1>
+</header>
+<p><a href="autoformacion.html">← Autoformación</a></p>
+<p><strong>Usos:</strong> 1 y 2. <strong>Caso:</strong> Arteixo (informe
+de conclusiones) y PIBICRA (fichas por propuesta).
+<strong>Duración:</strong> de 45 a 60 minutos.</p>
+<h2 id="qué-se-hace">Qué se hace</h2>
+<p>Leer todo el material de un contrato que termina antes de redactar el
+siguiente, y leer las respuestas de una consulta preliminar una a una,
+con lo que dice un solo participante aparte.</p>
+<h2 id="prompts">Prompts</h2>
+<p>Literales, como se usaron en la serie. Donde dicen {CARPETA}, se
+adjuntan los ficheros y se pide la salida en el chat.</p>
+<pre class="text"><code>Te adjunto la documentación de ejecución de un contrato que termina y que vamos a volver a licitar: pliegos, contrato, modificaciones, partes del contratista, incidencias, quejas, requerimientos, actas de recepción, penalidades y facturas. Necesito preparar el informe de necesidad del nuevo contrato.
+
+1. Lee todos los documentos, sin excepción. Al empezar, dime cuántos has recibido, cuántas páginas suman, cuántos has podido leer completos y si hay duplicados; si alguno no se lee bien (escaneado, cortado, protegido), dímelo y no lo sustituyas por suposiciones.
+2. Clasifica todos los problemas, incidencias y quejas con categorías que salgan del propio material, no de una lista previa. Dime qué has contado como una incidencia y en qué casos has dudado. Para cada categoría: cuántas veces aparece, en qué periodo, si va a más o a menos, y dos o tres citas literales con el documento y la página de donde salen.
+3. Compara lo que dice el pliego con lo que pasó: prestaciones que se pidieron y no se usaron, prestaciones que se usaron y no estaban en el pliego, y obligaciones del contratista que nadie controló.
+4. Haz una lista aparte de lo que aparece una sola vez, aunque parezca menor.
+5. Dime qué información falta para poder afirmar algo (por ejemplo, meses sin partes o incidencias sin respuesta).
+
+Separa siempre lo que dicen los documentos de lo que tú deduces. No valores la actuación del contratista ni propongas cláusulas: eso vendrá después.</code></pre>
+<pre class="text"><code>Te adjunto el documento de la consulta preliminar del mercado (objeto, retos y preguntas) y todas las respuestas recibidas. Tengo que preparar el informe del art. 115.3 LCSP y, después, los pliegos.
+
+1. Haz una tabla con una fila por pregunta de la consulta y una columna por participante, con su respuesta resumida en una línea y la cita literal que la sostiene. Si un participante no responde a una pregunta, deja la casilla vacía y márcala: el silencio también es un dato.
+2. Para cada pregunta, dime en qué coinciden la mayoría y en qué discrepan. Las discrepancias, con nombre de quien dice qué.
+3. Lista aparte las aportaciones que hace un solo participante: soluciones, riesgos, cifras o advertencias que nadie más menciona.
+4. Recoge todas las cifras (presupuesto, plazos, madurez tecnológica, costes de mantenimiento) con su fuente, y compáralas con las que figuran en el documento de la consulta.
+5. Señala qué respuestas empujan hacia una solución propia de un participante (marca, formato, arquitectura) que podría restringir la competencia si pasa tal cual al pliego.
+
+No decidas qué debe ir al pliego. No mezcles respuestas de distintos participantes en una misma cita. Lo confidencial, márcalo como tal.</code></pre>
+<pre class="text"><code>Te adjunto el informe de conclusiones de una consulta preliminar del mercado. Léelo completo y dime, con página: (1) qué exige el art. 115.3 LCSP que contenga el informe y qué contiene realmente; (2) todas las cifras que aparecen y si son coherentes entre sí; (3) qué se preguntó a los participantes y no tiene respuesta en el informe; (4) qué aportaciones se atribuyen a «algunas» entidades sin cuantificar y podrían acabar en el pliego; (5) qué datos aparecen en el cuerpo y no llegan a las conclusiones. Separa lo que dice el documento de lo que tú deduces, y no valores la actuación del órgano.</code></pre>
+<h2 id="qué-mirar-en-la-salida-y-lo-que-salió-en-la-serie">Qué mirar en
+la salida y lo que salió en la serie</h2>
+<p>Que separe lo que dicen los documentos de lo que deduce. En Arteixo,
+el informe agregado solo permitió el prompt adaptado (siete
+incoherencias, comprobadas contra el PDF). En PIBICRA, con una ficha por
+propuesta salieron el «2 de 13» del almacenamiento y la propuesta que
+reconoce que no llega.</p>
+<p><strong>Entrega:</strong> Segunda entrega. El uso 1 (mapa de la
+necesidad con el contrato saliente) no se probó con un caso real: el
+ejemplo tenía cifras inventadas. <strong>Material publicado:</strong> <a
+href="https://jcarlosmelian.substack.com">https://jcarlosmelian.substack.com</a>.</p>
+<h2 id="para-pensar">Para pensar</h2>
+<p>¿Qué respuestas individuales de una consulta podrías obtener tú que
+desde fuera no se ven?</p>
+<footer>HARDMAN · El método como taller. Material preparado con ayuda de Claude (Anthropic). Casos públicos; los datos sintéticos se señalan en cada página.</footer>
+</body>
+</html>

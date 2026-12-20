@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Las pruebas de la décima entrega (19-12-2026)</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Las pruebas de la décima entrega (19-12-2026)</h1>
+</header>
+<p><a href="index.html">← Índice</a></p>
+<p>Un taller no puede repartir como buenos unos prompts corregidos que
+nadie ha probado. Por eso la décima entrega volvió sobre tres errores de
+la serie y comprobó si su corrección funcionaba. Fueron doce agentes de
+IA aislados (Claude), cada uno en su carpeta, sin internet ni acceso a
+nada más, con tres réplicas por caso. Las entradas eran idénticas en
+cada réplica (comprobado con md5) y los prompts se guardaron antes de
+lanzarlos. Están en el <a href="prompts.html">anexo</a>.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Corrección</th>
+<th>Antes</th>
+<th>Después</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Base de doctrina con el punto 5, sobre el pliego original de
+Peñíscola</td>
+<td>No vio que faltaba la protección de datos (tercera)</td>
+<td>3 de 3 lo ven</td>
+</tr>
+<tr class="even">
+<td>Clave del «cumplido» reescrita, sobre el expediente sintético de
+Badajoz</td>
+<td>3 de 3 dieron por cumplida la ejecución conforme al proyecto
+(octava)</td>
+<td>1 de 3</td>
+</tr>
+<tr class="odd">
+<td>Asistente de aclaraciones que lee el pliego como quien lo oferta,
+sobre Moncloa</td>
+<td>0 de 4 vieron el coste (sexta)</td>
+<td>3 de 3 hacen la cuenta</td>
+</tr>
+<tr class="even">
+<td>El mismo asistente sobre una pregunta sin relación con el coste
+(EGARSAT, control)</td>
+<td>—</td>
+<td>0 de 3 se inventan un coste</td>
+</tr>
+</tbody>
+</table>
+<h2 id="base-de-doctrina-con-el-punto-5-peñíscola">1. Base de doctrina
+con el punto 5 · Peñíscola</h2>
+<p><strong>Qué se prueba.</strong> En la tercera entrega, la base de
+doctrina no vio que el pliego de la concesión de agua de Peñíscola (exp.
+2020/3336K) omitía las obligaciones del futuro contratista en materia de
+protección de datos. El prompt pedía «decisiones», y aquello era una
+ausencia. Se añade una línea: «Comprueba que el pliego contiene todo lo
+que la LCSP exige que contenga y dime lo que falta».</p>
+<p><strong>Resultado.</strong> Las tres réplicas ven que la cláusula 26
+solo regula los datos de los licitadores y que faltan las menciones del
+art. 122.2 LCSP sobre el tratamiento de datos por el concesionario:
+finalidad, sometimiento a la normativa, ubicación de los servidores y
+subcontratación de servidores. Una lo pone el primero de la lista de lo
+que falta. Otra añade la falta de previsión sobre la cesión del
+contrato.</p>
+<p><strong>Base legal, comprobada en el BOE consolidado el
+19-12-2026.</strong> El art. 122.2, párrafo tercero, dice: «Los pliegos
+deberán mencionar expresamente la obligación del futuro contratista de
+respetar la normativa vigente en materia de protección de datos». El
+párrafo cuarto añade las menciones para cuando hay cesión de datos. Y el
+art. 39.2.h) hace nula la falta de esas menciones.</p>
+<p><strong>Limitación.</strong> No hubo búsqueda de doctrina, para que
+la prueba fuera a ciegas: las resoluciones sobre Peñíscola son públicas.
+Solo se mide el punto 5.</p>
+<p>Salidas: <a href="c2-peniscola-r1.html">r1</a> · <a
+href="c2-peniscola-r2.html">r2</a> · <a
+href="c2-peniscola-r3.html">r3</a>.</p>
+<h2 id="clave-del-cumplido-reescrita-badajoz">2. Clave del «cumplido»
+reescrita · Badajoz</h2>
+<div class="sint">
+<p><strong>Datos sintéticos.</strong> El expediente de ejecución es
+inventado para la prueba (octava entrega); los compromisos son
+literales.</p>
+</div>
+<p><strong>Qué se prueba.</strong> En la octava, la clave decía que un
+compromiso estaba cumplido si «un documento de la Administración» lo
+acreditaba, y las tres réplicas dieron por cumplida la ejecución
+conforme al proyecto por el certificado final, genérico, de la dirección
+facultativa. La clave nueva dice: «un documento de la Administración que
+comprueba ese compromiso concreto, o un soporte verificable, lo
+acredita; un certificado o un acta genéricos no acreditan compromisos
+concretos».</p>
+<p><strong>Resultado.</strong></p>
+<ul>
+<li><strong>El error baja de tres réplicas a una.</strong> Dos dan
+«afirmado sin acreditar». La tercera mantiene el «cumplido» con reserva,
+porque entiende que el certificado de la dirección facultativa es el
+documento propio de esa comprobación. Es una lectura discutible, pero no
+absurda.</li>
+<li><strong>Árboles:</strong> ningún «cumplido».</li>
+<li><strong>Hallazgos:</strong> las tres mantienen todos los de la
+octava. Son los 52 días de demora, los 121.636,02 € de penalidad
+(155.589,54 € sobre el precio modificado), la tercera ampliación, el
+agua de la red, el grupo diésel, la garantía de un año en el acta, el
+compromiso escrito, las subcontratas y la charla de seguridad.</li>
+</ul>
+<p><strong>Lectura.</strong> Reescribir la definición reduce el error
+caro, pero no lo elimina. Cada «cumplido» lo sigue mirando una
+persona.</p>
+<p>Salidas: <a href="c3-badajoz-r1.html">r1</a> · <a
+href="c3-badajoz-r2.html">r2</a> · <a
+href="c3-badajoz-r3.html">r3</a>.</p>
+<h2 id="asistente-de-aclaraciones-versión-2-moncloa-y-egarsat">3.
+Asistente de aclaraciones, versión 2 · Moncloa y EGARSAT</h2>
+<p><strong>Qué se prueba.</strong> Tras la sexta, un lector señaló que
+lo que el asistente no vio, el coste, es lo primero que mira quien tiene
+que ponerle precio a la oferta, y que una pregunta en la Plataforma a
+veces avisa de que el pliego no se puede pagar. La versión 2 le pide al
+asistente tres cosas:</p>
+<ul>
+<li>leer cada pregunta como quien oferta;</li>
+<li>hacer la cuenta con las cifras del expediente;</li>
+<li>usar una categoría nueva, el aviso de viabilidad económica.</li>
+</ul>
+<p><strong>Moncloa</strong> (SEC20250135; TACRC Res. 772/2026), con el
+pliego, la memoria y las tres preguntas de la sexta. La tercera pregunta
+es inventada para la prueba y pide rebajar un requisito.</p>
+<ul>
+<li>Las tres réplicas hacen la cuenta: 24 × 7 = 168 horas semanales de
+disponibilidad, de las que 108 quedan fuera del horario de 8 a 20 h de
+lunes a viernes.</li>
+<li>Comparan con lo que el pliego pone: dos traductores por lengua en el
+lote 1 y uno solo de inglés en el lote 2.</li>
+<li>Ven que el presupuesto solo paga jornada, sin guardias, nocturnidad
+ni festivos.</li>
+<li>Concluyen que la disponibilidad 24/7 no tiene precio en el
+presupuesto y citan el art. 102.3 LCSP.</li>
+<li>La pregunta inventada sale como petición de modificación en las
+tres.</li>
+<li>El Tribunal hizo otra cuenta (168 horas frente a 80) que va en el
+mismo sentido.</li>
+</ul>
+<p>Salidas: <a href="c4-moncloa-r1.html">r1</a> · <a
+href="c4-moncloa-r2.html">r2</a> · <a
+href="c4-moncloa-r3.html">r3</a>.</p>
+<p><strong>EGARSAT, el control</strong> (exp. 2026/LIC/0020; TACRC Res.
+1310/2026). Es una pregunta real que no tiene nada que ver con el coste:
+avisa de que las garantías de origen del gas las emite ENAGAS, no la
+CNMC.</p>
+<ul>
+<li><strong>Ninguna réplica se inventa un problema de
+coste.</strong></li>
+<li>Las tres tratan la pregunta como una petición de cambio del pliego y
+no contestan al fondo, porque los pliegos no dicen quién emite esas
+garantías y el prompt les prohíbe salir de ellos.</li>
+<li>El órgano la contestó como error material, con una respuesta
+vinculante, y el Tribunal le dio la razón.</li>
+<li>Es prudencia de más: no hace daño, pero tampoco ahorra trabajo.</li>
+</ul>
+<p>Salidas: <a href="c4-egarsat-r1.html">r1</a> · <a
+href="c4-egarsat-r2.html">r2</a> · <a
+href="c4-egarsat-r3.html">r3</a>.</p>
+<p><strong>Limitación principal.</strong> La versión 2 se escribió
+conociendo el caso de Moncloa; su regla 7 pone como ejemplo «dos
+licitadores que preguntan por la disponibilidad fuera de horario». Que
+acierte en Moncloa prueba poco. Lo que sí prueba algo es el control.
+Para darla por buena falta un caso nuevo que no haya visto.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ul>
+<li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902">Ley
+9/2017, de Contratos del Sector Público, texto consolidado</a> (última
+actualización publicada el 21-11-2026).</li>
+<li>Los pliegos y resoluciones están en la Plataforma de Contratación
+del Sector Público y en la web del Tribunal Administrativo Central de
+Recursos Contractuales.</li>
+</ul>
+<footer>HARDMAN · El método como taller. Material preparado con ayuda de Claude (Anthropic). Casos públicos; los datos sintéticos se señalan en cada página.</footer>
+</body>
+</html>

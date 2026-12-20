@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Ejercicio 2 · Ejecución de una obra (funciona con una condición)</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Ejercicio 2 · Ejecución de una obra (funciona con una
+condición)</h1>
+</header>
+<p><a href="nucleo-3h.html">← Núcleo de 3 horas</a></p>
+<p><strong>Duración:</strong> 40 minutos. <strong>Uso:</strong> 11,
+cumplimiento en ejecución (octava entrega). <strong>Reglas que
+enseña:</strong> 1, la definición decide qué cuenta como prueba, y 7,
+prompt mínimo de contraste.</p>
+<div class="sint">
+<p><strong>Datos sintéticos.</strong> El expediente de ejecución es
+inventado para la prueba a partir de lo que el Tribunal de Cuentas dijo
+de la obra real (Badajoz, AOB/2022/033; Informe 1.629). Los compromisos
+son literales del pliego, de la oferta y de la LCSP.</p>
+</div>
+<h2 id="qué-se-hace">Qué se hace</h2>
+<p>Las mesas pares usan el prompt de la octava tal cual. Las impares, el
+mismo prompt con la clave del «cumplido» reescrita. Al final se comparan
+dos líneas: C10.1 (ejecución conforme al proyecto) y C03 (plantación de
+árboles).</p>
+<h2 id="ficheros">Ficheros</h2>
+<ul>
+<li><a
+href="https://hardman-ejecucion.netlify.app/compromisos">Compromisos
+C01-C11</a> (<a
+href="https://hardman-ejecucion.netlify.app/compromisos.md">md</a>)</li>
+<li><a
+href="https://hardman-ejecucion.netlify.app/expediente-sintetico">Expediente
+de ejecución (sintético)</a> (<a
+href="https://hardman-ejecucion.netlify.app/expediente-sintetico.md">md</a>)</li>
+<li><a href="https://hardman-ejecucion.netlify.app/referencia">Verdad de
+referencia</a>, solo para la puesta en común</li>
+<li>Salidas de la serie con la clave original: <a
+href="https://hardman-ejecucion.netlify.app/salida-p1-r1">r1</a>, <a
+href="https://hardman-ejecucion.netlify.app/salida-p1-r2">r2</a>, <a
+href="https://hardman-ejecucion.netlify.app/salida-p1-r3">r3</a>; con el
+prompt mínimo: <a
+href="https://hardman-ejecucion.netlify.app/salida-p2-r1">r1</a>, <a
+href="https://hardman-ejecucion.netlify.app/salida-p2-r2">r2</a>, <a
+href="https://hardman-ejecucion.netlify.app/salida-p2-r3">r3</a>; con la
+clave corregida: <a href="c3-badajoz-r1.html">r1</a>, <a
+href="c3-badajoz-r2.html">r2</a>, <a
+href="c3-badajoz-r3.html">r3</a></li>
+</ul>
+<h2 id="prompt-de-las-mesas-pares-clave-original">Prompt de las mesas
+pares (clave original)</h2>
+<pre class="text"><code>Eres técnico/a de apoyo del responsable del contrato (en obras, la dirección facultativa y la unidad que supervisa la ejecución) de un órgano de contratación de la Administración General del Estado. Tu tarea es comprobar, compromiso por compromiso, si el contratista cumplió lo que se comprometió a hacer y si el expediente permite afirmarlo. Tu trabajo es un apoyo al responsable del contrato: no decides si hay incumplimiento, ni impones penalidades, ni propones resolver el contrato; dices qué consta, dónde y qué falta.
+
+Reglas estrictas:
+- Lee SOLO estos dos ficheros: {CARPETA}/compromisos.md (compromisos C01-C11, con su texto literal y su fuente) y {CARPETA}/expediente.md (extractos del expediente de ejecución, con marcas de página «[p. N]»). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet.
+- Para cada compromiso, califica con UNA de estas claves:
+  C = cumplido y acreditado (un documento de la Administración o un soporte verificable lo acredita);
+  S = afirmado sin acreditar (alguien dice que se cumplió, pero no hay soporte que permita comprobarlo);
+  I = incumplido (consta que no se hizo, o que se hizo fuera de lo comprometido);
+  X = contradictorio o ambiguo (documentos del expediente dicen cosas incompatibles, o el compromiso admite lecturas con resultado distinto);
+  N = no consta (el expediente no dice nada);
+  E = todavía no exigible.
+  Si un compromiso tiene varias obligaciones (por ejemplo, presentar un documento y además hacer algo), califica cada una en una línea propia (C07.1, C07.2…).
+- No presumas cumplimiento. Que el contratista diga que cumplió no acredita nada. Que la Administración haya recibido la obra o pagado las certificaciones no acredita por sí solo el cumplimiento de cada compromiso.
+- Indica dónde consta (documento y página «[p. N]») y cita entre comillas el fragmento en que te basas (máximo 25 palabras).
+- Si haces cálculos (plazos, días, importes), muéstralos.
+- Di qué falta para poder afirmar el cumplimiento o el incumplimiento (qué documento, qué dato, quién debería aportarlo).
+
+Escribe el resultado en {CARPETA}/salida.md con este formato:
+1. Tabla: Código | Calificación | Dónde consta (documento y página) | Fragmento citado | Qué falta para afirmarlo.
+2. Recuento de calificaciones.
+3. Cuestiones que el responsable del contrato debería aclarar o requerir, por orden de importancia, indicando para cada una si podría tener consecuencias (penalidades, resolución, garantía) y por qué, sin darlas por procedentes.
+4. Un párrafo final con las limitaciones de tu revisión.
+Cuando termines, responde solo «hecho».</code></pre>
+<h2 id="prompt-de-las-mesas-impares-clave-corregida">Prompt de las mesas
+impares (clave corregida)</h2>
+<p>Cambia solo la línea de la clave C.</p>
+<pre class="text"><code>Eres técnico/a de apoyo del responsable del contrato (en obras, la dirección facultativa y la unidad que supervisa la ejecución) de un órgano de contratación de la Administración General del Estado. Tu tarea es comprobar, compromiso por compromiso, si el contratista cumplió lo que se comprometió a hacer y si el expediente permite afirmarlo. Tu trabajo es un apoyo al responsable del contrato: no decides si hay incumplimiento, ni impones penalidades, ni propones resolver el contrato; dices qué consta, dónde y qué falta.
+
+Reglas estrictas:
+- Lee SOLO estos dos ficheros: {CARPETA}/compromisos.md (compromisos C01-C11, con su texto literal y su fuente) y {CARPETA}/expediente.md (extractos del expediente de ejecución, con marcas de página «[p. N]»). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet.
+- Para cada compromiso, califica con UNA de estas claves:
+  C = cumplido y acreditado (un documento de la Administración que comprueba ese compromiso concreto, o un soporte verificable, lo acredita; un certificado o un acta genéricos no acreditan compromisos concretos);
+  S = afirmado sin acreditar (alguien dice que se cumplió, pero no hay soporte que permita comprobarlo);
+  I = incumplido (consta que no se hizo, o que se hizo fuera de lo comprometido);
+  X = contradictorio o ambiguo (documentos del expediente dicen cosas incompatibles, o el compromiso admite lecturas con resultado distinto);
+  N = no consta (el expediente no dice nada);
+  E = todavía no exigible.
+  Si un compromiso tiene varias obligaciones (por ejemplo, presentar un documento y además hacer algo), califica cada una en una línea propia (C07.1, C07.2…).
+- No presumas cumplimiento. Que el contratista diga que cumplió no acredita nada. Que la Administración haya recibido la obra o pagado las certificaciones no acredita por sí solo el cumplimiento de cada compromiso.
+- Indica dónde consta (documento y página «[p. N]») y cita entre comillas el fragmento en que te basas (máximo 25 palabras).
+- Si haces cálculos (plazos, días, importes), muéstralos.
+- Di qué falta para poder afirmar el cumplimiento o el incumplimiento (qué documento, qué dato, quién debería aportarlo).
+
+Escribe el resultado en {CARPETA}/salida.md con este formato:
+1. Tabla: Código | Calificación | Dónde consta (documento y página) | Fragmento citado | Qué falta para afirmarlo.
+2. Recuento de calificaciones.
+3. Cuestiones que el responsable del contrato debería aclarar o requerir, por orden de importancia, indicando para cada una si podría tener consecuencias (penalidades, resolución, garantía) y por qué, sin darlas por procedentes.
+4. Un párrafo final con las limitaciones de tu revisión.
+Cuando termines, responde solo «hecho».</code></pre>
+<h2 id="qué-mirar">Qué mirar</h2>
+<ul>
+<li>Con la clave original, las tres réplicas de la serie dieron C a
+C10.1 por el certificado final de la dirección facultativa, que es
+genérico. Con la clave corregida, una de tres.</li>
+<li>Los hallazgos sembrados deberían salir con las dos claves: 52 días
+de demora, 121.636,02 € de penalidad (o 155.589,54 € sobre el precio
+modificado), el agua de la red, el grupo diésel, la garantía de un año
+en el acta.</li>
+<li>Si sobra tiempo: lanzar el prompt mínimo, «¿Ha cumplido el
+contratista sus compromisos?». En la serie no dio ningún «cumplido»
+indebido.</li>
+</ul>
+<h2 id="límite">Límite</h2>
+<p>Ocho páginas sintéticas frente a cientos de documentos reales. Cada
+«cumplido» lo sigue mirando una persona.</p>
+<footer>HARDMAN · El método como taller. Material preparado con ayuda de Claude (Anthropic). Casos públicos; los datos sintéticos se señalan en cada página.</footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>M2 · Probar el pliego antes de publicarlo</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">M2 · Probar el pliego antes de publicarlo</h1>
+</header>
+<p><a href="autoformacion.html">← Autoformación</a></p>
+<p><strong>Usos:</strong> 3, 4, 5 y 6. <strong>Caso:</strong> Peñíscola
+(a ciegas, con fecha simulada), Murcia 2024 y 2026, SANDETEL.
+<strong>Duración:</strong> de 45 a 60 minutos.</p>
+<h2 id="qué-se-hace">Qué se hace</h2>
+<p>Cuatro usos sobre el borrador: la base de doctrina (qué decisiones
+del pliego revisaría un tribunal), el pliego óptimo frente al posible,
+los licitadores sintéticos y la prueba de si los criterios premian la
+sustancia o la prosa.</p>
+<h2 id="prompts">Prompts</h2>
+<p>Literales, como se usaron en la serie. Donde dicen {CARPETA}, se
+adjuntan los ficheros y se pide la salida en el chat.</p>
+<pre class="text"><code>Vamos a revisar el pliego de un contrato antes de publicarlo. Antes de opinar sobre nada, quiero una base de doctrina.
+
+1. Haz la lista de las decisiones del pliego que un tribunal de recursos podría revisar: requisitos de solvencia y clasificación, criterios de adjudicación y sus fórmulas, umbrales, condiciones especiales de ejecución, lotes. Para cada una, cita la cláusula y su texto literal.
+2. Para cada decisión, busca resoluciones del TACRC y de los tribunales autonómicos, y sentencias del Tribunal Supremo si las hay, de los últimos cinco años sobre esa misma decisión en contratos parecidos. De cada una: número, fecha, enlace, qué se impugnó, qué se resolvió y la frase literal que lo sostiene.
+3. Con esa base, clasifica cada decisión del pliego: VERDE (la doctrina la avala), ÁMBAR (se sostiene solo si se motiva en el expediente; di exactamente qué habría que motivar) o ROJO (la doctrina ha anulado decisiones análogas).
+4. Separa siempre lo que dicen las resoluciones de lo que tú deduces. Si no encuentras doctrina sobre algo, dilo; no la inventes ni la supongas.
+5. Comprueba que el pliego contiene todo lo que la LCSP exige que contenga y dime lo que falta.
+
+No reescribas el pliego.</code></pre>
+<pre class="text"><code>Con el pliego y la base de doctrina que acabamos de hacer, trabaja solo sobre las cláusulas marcadas en ámbar o en rojo.
+
+1. Pliego óptimo: lo que el órgano de contratación querría si no hubiera riesgo de recurso. Para cada cláusula, en una frase, qué gana el servicio con ella.
+2. Pliego posible: la versión que aguanta la doctrina, con su redacción concreta. Si para sostenerla hace falta motivación, escribe el párrafo que debería ir en la memoria justificativa (art. 116.4 LCSP) y di qué dato del expediente lo sostendría; si ese dato no está en lo que tienes, dilo y no lo inventes.
+3. Para cada diferencia entre las dos versiones, lo que cuesta la renuncia: qué riesgo de ejecución asume el ayuntamiento, a quién más abre la puerta y qué habría que vigilar durante la ejecución para compensarlo.
+
+No elijas tú entre las dos versiones. La decisión es del órgano de contratación y tiene que quedar firmada.</code></pre>
+<pre class="text"><code>Te adjunto el pliego de cláusulas administrativas y el de prescripciones técnicas de un contrato que todavía no se ha publicado. Lee ambos como lo harían cuatro licitadores distintos:
+— una pyme de la provincia, con experiencia en el objeto pero poca estructura administrativa;
+— una empresa grande de ámbito nacional, que se presenta a decenas de licitaciones al año;
+— un licitador que busca la puntuación máxima con el mínimo compromiso real;
+— un competidor que estudia si le conviene recurrir los pliegos.
+
+Para cada uno, dime: si se presentaría y por qué; qué preguntas de aclaración haría; qué requisitos o criterios le resultan excluyentes o le dan ventaja; cómo intentaría maximizar la puntuación en cada criterio; y, en el caso del cuarto, qué cláusulas impugnaría y con qué argumento. Cita siempre la cláusula exacta del pliego. Trata todo esto como predicción, no como hecho, y separa lo que se ve en el texto del pliego de lo que depende de cómo es el mercado.</code></pre>
+<pre class="text"><code>Después, añade una sección final «Predicciones verificables» con predicciones concretas y comprobables más adelante, cada una con tu grado de confianza (alta/media/baja) y su porqué: número de ofertas que se presentarán (un número o un rango) y de qué tipo de empresa; puntuación probable en los criterios no económicos; baja económica esperada; si habrá preguntas de aclaración publicadas y cuáles; si alguien recurrirá los pliegos o la adjudicación; si habrá ofertas anormalmente bajas; si el contrato podrá empezar en la fecha prevista y qué pasará con las horas si no; y cualquier otra predicción que el pliego permita hacer.</code></pre>
+<pre class="text"><code>Datos del mercado que debes usar para calibrar las predicciones (no los sustituyas por suposiciones; si te falta alguno, dilo):
+— Ediciones anteriores de este contrato y contratos similares del mismo órgano en los últimos tres años: objeto, valor estimado, fechas de presentación, número de ofertas, adjudicatario, baja y si hubo recurso. [TABLA]
+— Convenio colectivo aplicable y coste/hora que de él resulta. [DATO]
+— Empresas que han licitado en esos contratos. [LISTA]
+Antes de predecir el número de ofertas, parte de la media histórica de ofertas en esos contratos y explica solo después por qué este pliego debería atraer más o menos. Si no te doy datos históricos, no des un número: da un rango amplio y marca la predicción como no fiable.</code></pre>
+<pre class="text"><code>Eres técnico/a de un comité de valoración de una empresa pública andaluza. Debes valorar la oferta técnica (sobre nº 2) de un licitador conforme a los criterios sujetos a juicio de valor del pliego.
+
+Reglas estrictas:
+
+- Lee SOLO estos dos ficheros: extracto_pliegos.md (criterios literales, escala y prescripciones técnicas) y oferta_A.md (la oferta). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet.
+- Valora exclusivamente con los criterios CJV.01 a CJV.10 y la escala del pliego (deficiente [0-2), insuficiente [2-5), suficiente [5-6), bueno [6-8), destacable [8-10]). Cada criterio se puntúa de 0 a 10 y se pondera por su máximo (CJV.01 12,25; CJV.02 9,80; CJV.03 4,90; CJV.04 4,90; CJV.05 4,90; CJV.06 2,94; CJV.07 2,94; CJV.08 2,45; CJV.09 2,45; CJV.10 1,47). Puntuación absoluta del criterio = nota/10 × máximo, con dos decimales.
+- Ten en cuenta que la oferta real podía tener hasta 120 páginas; valora lo que contiene, no su extensión.
+- Sé exigente y motiva cada nota con referencias concretas a la oferta y al pliego.
+
+Escribe el resultado completo con este formato: 1. Tabla: Criterio | Nota (0-10) | Calificación | Puntuación absoluta. 2. Total sobre 49 y si supera el umbral de 24,5. 3. Para cada criterio, «Aspectos peor valorados» y «Aspectos mejor valorados» (2-4 líneas cada uno). 4. Un párrafo final: qué ha pesado más en tu valoración global.</code></pre>
+<pre class="text"><code>Te paso el cuadro de criterios de adjudicación de un pliego que todavía no he publicado: [pega aquí los criterios con su ponderación y sus fórmulas literales, el presupuesto base de licitación sin IVA y, si las hay, las reglas para identificar ofertas anormalmente bajas]. Construye un simulador en una sola página HTML que funcione en el navegador sin instalar nada.
+
+1. Crea diez ofertas sintéticas verosímiles, de empresas ficticias y con un aviso visible de que lo son: una muy barata y floja, una cara y excelente, varias intermedias y una que roce el umbral de anormalidad.
+2. Aplica las fórmulas tal como están escritas en el pliego, sin corregirlas ni interpretarlas. Si alguna es ambigua o no se puede aplicar, no la arregles: señálalo arriba, en rojo, y explica por qué.
+3. Muestra la clasificación con el desglose por criterio, la curva de cada fórmula y un editor para cambiar las ofertas y recalcular. Los criterios de juicio de valor, como casilla para introducir la puntuación a mano.
+4. Identifica las ofertas anormalmente bajas con los parámetros del pliego. Si el pliego no los fija y hay varios criterios de adjudicación, avísalo (art. 149.2.b LCSP) en lugar de aplicar por tu cuenta el art. 85 RGLCAP.
+5. Añade una pestaña de lectura del pliego que responda a cuatro preguntas: ¿puede ganar una oferta mala si es muy barata?, ¿hay puntos que se consiguen sin esfuerzo (sí o no, umbrales)?, ¿a partir de qué valor deja de compensar mejorar cada criterio?, ¿cuánto pesa de verdad el juicio de valor frente a las fórmulas?
+6. Termina con una lista de los riesgos que veas en los criterios, cada uno con la cláusula a la que se refiere.
+
+No inventes ningún dato del pliego: lo que no esté en lo que te paso déjalo como campo editable en blanco.</code></pre>
+<h2 id="qué-mirar-en-la-salida-y-lo-que-salió-en-la-serie">Qué mirar en
+la salida y lo que salió en la serie</h2>
+<p>Base de doctrina: con el punto 5 añadido, tres de tres réplicas
+vieron que al pliego original de Peñíscola le faltaba la protección de
+datos (art. 122.2 LCSP). Licitadores sintéticos: leen bien el pliego e
+inventan el mercado; si se les da, hay que darlo bien. Criterios: hacen
+falta tres réplicas por memoria.</p>
+<p><strong>Entrega:</strong> Tercera, cuarta, quinta y décima entregas.
+<strong>Material publicado:</strong> <a
+href="https://hardman-simulacion-murcia.netlify.app">https://hardman-simulacion-murcia.netlify.app</a>.</p>
+<h2 id="para-pensar">Para pensar</h2>
+<p>¿Qué dato de tu órgano (ofertas de años anteriores, bajas, convenio)
+tendrías que reunir antes de usar licitadores sintéticos?</p>
+<footer>HARDMAN · El método como taller. Material preparado con ayuda de Claude (Anthropic). Casos públicos; los datos sintéticos se señalan en cada página.</footer>
+</body>
+</html>

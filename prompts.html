@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Anexo: los prompts de la serie</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Anexo: los prompts de la serie</h1>
+</header>
+<p><a href="index.html">← Índice</a></p>
+<p>Literales, como se usaron o se publicaron en cada entrega. {CARPETA}
+es la carpeta aislada de cada agente en las pruebas; en un chat, se
+adjuntan los ficheros y se pide la salida en la conversación. Los textos
+entre corchetes son huecos para rellenar.</p>
+<h2 id="primera-entrega-el-método-de-las-lecturas-imposibles">Primera
+entrega · El método de las lecturas imposibles</h2>
+<h3 id="saber-de-dónde-partimos-auditoría-del-propio-uso">Saber de dónde
+partimos (auditoría del propio uso)</h3>
+<pre class="text"><code>Busca en las conversaciones anteriores a las que tengas acceso de este año. Primero, dime a qué puedes acceder y a qué no. Haz una búsqueda separada para cada fase del contrato público (detección de la necesidad y preparación del expediente, redacción de pliegos, licitación y aclaraciones, valoración de ofertas, ejecución, control y recursos) antes de resumir.
+
+Enumera los usos que hago de la IA en mi trabajo de contratación, agrupados por fase. Para cada uno, indica la conversación de la que sale y su fecha. Después dime qué usos hacen mi trabajo más rápido, cuáles lo hacen mejor (más preciso, riguroso o mejor fundado) y cuáles me permiten hacer algo que antes no podía. Un uso puede estar en más de una categoría.
+
+Por último, dime cómo parece haber cambiado mi uso con el tiempo y lista las conversaciones que has revisado. Básate sólo en las conversaciones que hayas encontrado. No inventes títulos ni supongas trabajos que no veas.</code></pre>
+<h3 id="licitadores-sintéticos">Licitadores sintéticos</h3>
+<pre class="text"><code>Te adjunto el pliego de cláusulas administrativas y el de prescripciones técnicas de un contrato que todavía no se ha publicado. Lee ambos como lo harían cuatro licitadores distintos:
+— una pyme de la provincia, con experiencia en el objeto pero poca estructura administrativa;
+— una empresa grande de ámbito nacional, que se presenta a decenas de licitaciones al año;
+— un licitador que busca la puntuación máxima con el mínimo compromiso real;
+— un competidor que estudia si le conviene recurrir los pliegos.
+
+Para cada uno, dime: si se presentaría y por qué; qué preguntas de aclaración haría; qué requisitos o criterios le resultan excluyentes o le dan ventaja; cómo intentaría maximizar la puntuación en cada criterio; y, en el caso del cuarto, qué cláusulas impugnaría y con qué argumento. Cita siempre la cláusula exacta del pliego. Trata todo esto como predicción, no como hecho, y separa lo que se ve en el texto del pliego de lo que depende de cómo es el mercado.</code></pre>
+<h3
+id="memorias-sintéticas-para-probar-los-criterios-generar-y-valorar">Memorias
+sintéticas para probar los criterios (generar y valorar)</h3>
+<pre class="text"><code>A partir de este pliego, redacta cuatro memorias técnicas breves para el criterio [nombre y subcriterios]: una excelente, con compromisos concretos, medibles y verificables en ejecución; una correcta pero genérica; una que repite el pliego con buena redacción y sin compromisos propios; y una deficiente. No me digas cuál es cuál: numeralas al azar y guarda la clave aparte.</code></pre>
+<pre class="text"><code>Valora estas cuatro memorias aplicando exclusivamente los criterios y subcriterios del pliego, tal y como están redactados. Para cada puntuación, cita la frase del pliego que la justifica y la frase de la memoria que la sostiene. Si el pliego no te permite distinguir entre dos memorias, dilo expresamente.</code></pre>
+<h3
+id="revisor-que-aprende-de-las-correcciones-del-servicio-jurídico">Revisor
+que aprende de las correcciones del servicio jurídico</h3>
+<pre class="text"><code>Te adjunto entre cinco y diez pares de documentos: el borrador de pliego remitido por el servicio promotor y la versión definitiva tras el informe jurídico. Identifica los criterios que hay detrás de las correcciones. Para cada cambio, señala exactamente qué se ha modificado (no «claridad» o «seguridad jurídica», sino el rasgo concreto) y por qué importa. Conviértelo en una lista de no más de ocho criterios de revisión.
+
+Después, redacta las instrucciones para un asistente que revise borradores nuevos con esos criterios. El asistente debe señalar el pasaje concreto que no cumple, proponer un solo paso siguiente y pedir que se corrija. Nunca debe reescribir el pliego. Si algo queda fuera de los criterios, debe decirlo en vez de improvisar.</code></pre>
+<h2 id="segunda-entrega-leer-antes-de-licitar">Segunda entrega · Leer
+antes de licitar</h2>
+<h3 id="el-contrato-que-acaba">El contrato que acaba</h3>
+<pre class="text"><code>Te adjunto la documentación de ejecución de un contrato que termina y que vamos a volver a licitar: pliegos, contrato, modificaciones, partes del contratista, incidencias, quejas, requerimientos, actas de recepción, penalidades y facturas. Necesito preparar el informe de necesidad del nuevo contrato.
+
+1. Lee todos los documentos, sin excepción. Al empezar, dime cuántos has recibido, cuántas páginas suman, cuántos has podido leer completos y si hay duplicados; si alguno no se lee bien (escaneado, cortado, protegido), dímelo y no lo sustituyas por suposiciones.
+2. Clasifica todos los problemas, incidencias y quejas con categorías que salgan del propio material, no de una lista previa. Dime qué has contado como una incidencia y en qué casos has dudado. Para cada categoría: cuántas veces aparece, en qué periodo, si va a más o a menos, y dos o tres citas literales con el documento y la página de donde salen.
+3. Compara lo que dice el pliego con lo que pasó: prestaciones que se pidieron y no se usaron, prestaciones que se usaron y no estaban en el pliego, y obligaciones del contratista que nadie controló.
+4. Haz una lista aparte de lo que aparece una sola vez, aunque parezca menor.
+5. Dime qué información falta para poder afirmar algo (por ejemplo, meses sin partes o incidencias sin respuesta).
+
+Separa siempre lo que dicen los documentos de lo que tú deduces. No valores la actuación del contratista ni propongas cláusulas: eso vendrá después.</code></pre>
+<h3 id="la-consulta-preliminar-respuesta-por-respuesta">La consulta
+preliminar, respuesta por respuesta</h3>
+<pre class="text"><code>Te adjunto el documento de la consulta preliminar del mercado (objeto, retos y preguntas) y todas las respuestas recibidas. Tengo que preparar el informe del art. 115.3 LCSP y, después, los pliegos.
+
+1. Haz una tabla con una fila por pregunta de la consulta y una columna por participante, con su respuesta resumida en una línea y la cita literal que la sostiene. Si un participante no responde a una pregunta, deja la casilla vacía y márcala: el silencio también es un dato.
+2. Para cada pregunta, dime en qué coinciden la mayoría y en qué discrepan. Las discrepancias, con nombre de quien dice qué.
+3. Lista aparte las aportaciones que hace un solo participante: soluciones, riesgos, cifras o advertencias que nadie más menciona.
+4. Recoge todas las cifras (presupuesto, plazos, madurez tecnológica, costes de mantenimiento) con su fuente, y compáralas con las que figuran en el documento de la consulta.
+5. Señala qué respuestas empujan hacia una solución propia de un participante (marca, formato, arquitectura) que podría restringir la competencia si pasa tal cual al pliego.
+
+No decidas qué debe ir al pliego. No mezcles respuestas de distintos participantes en una misma cita. Lo confidencial, márcalo como tal.</code></pre>
+<h3 id="lo-que-se-puede-leer-desde-fuera-informe-agregado-arteixo">Lo
+que se puede leer desde fuera (informe agregado, Arteixo)</h3>
+<pre class="text"><code>Te adjunto el informe de conclusiones de una consulta preliminar del mercado. Léelo completo y dime, con página: (1) qué exige el art. 115.3 LCSP que contenga el informe y qué contiene realmente; (2) todas las cifras que aparecen y si son coherentes entre sí; (3) qué se preguntó a los participantes y no tiene respuesta en el informe; (4) qué aportaciones se atribuyen a «algunas» entidades sin cuantificar y podrían acabar en el pliego; (5) qué datos aparecen en el cuerpo y no llegan a las conclusiones. Separa lo que dice el documento de lo que tú deduces, y no valores la actuación del órgano.</code></pre>
+<h2 id="tercera-entrega-pliego-i">Tercera entrega · Pliego I</h2>
+<h3 id="base-de-doctrina-versión-publicada">Base de doctrina (versión
+publicada)</h3>
+<pre class="text"><code>Vamos a revisar el pliego de un contrato antes de publicarlo. Antes de opinar sobre nada, quiero una base de doctrina.
+
+1. Haz la lista de las decisiones del pliego que un tribunal de recursos podría revisar: requisitos de solvencia y clasificación, criterios de adjudicación y sus fórmulas, umbrales, condiciones especiales de ejecución, lotes. Para cada una, cita la cláusula y su texto literal.
+2. Para cada decisión, busca resoluciones del TACRC y de los tribunales autonómicos, y sentencias del Tribunal Supremo si las hay, de los últimos cinco años sobre esa misma decisión en contratos parecidos. De cada una: número, fecha, enlace, qué se impugnó, qué se resolvió y la frase literal que lo sostiene.
+3. Con esa base, clasifica cada decisión del pliego: VERDE (la doctrina la avala), ÁMBAR (se sostiene solo si se motiva en el expediente; di exactamente qué habría que motivar) o ROJO (la doctrina ha anulado decisiones análogas).
+4. Separa siempre lo que dicen las resoluciones de lo que tú deduces. Si no encuentras doctrina sobre algo, dilo; no la inventes ni la supongas.
+
+No reescribas el pliego.</code></pre>
+<h3
+id="base-de-doctrina-con-el-punto-5-versión-probada-en-la-décima">Base
+de doctrina con el punto 5 (versión probada en la décima)</h3>
+<pre class="text"><code>Vamos a revisar el pliego de un contrato antes de publicarlo. Antes de opinar sobre nada, quiero una base de doctrina.
+
+1. Haz la lista de las decisiones del pliego que un tribunal de recursos podría revisar: requisitos de solvencia y clasificación, criterios de adjudicación y sus fórmulas, umbrales, condiciones especiales de ejecución, lotes. Para cada una, cita la cláusula y su texto literal.
+2. Para cada decisión, busca resoluciones del TACRC y de los tribunales autonómicos, y sentencias del Tribunal Supremo si las hay, de los últimos cinco años sobre esa misma decisión en contratos parecidos. De cada una: número, fecha, enlace, qué se impugnó, qué se resolvió y la frase literal que lo sostiene.
+3. Con esa base, clasifica cada decisión del pliego: VERDE (la doctrina la avala), ÁMBAR (se sostiene solo si se motiva en el expediente; di exactamente qué habría que motivar) o ROJO (la doctrina ha anulado decisiones análogas).
+4. Separa siempre lo que dicen las resoluciones de lo que tú deduces. Si no encuentras doctrina sobre algo, dilo; no la inventes ni la supongas.
+5. Comprueba que el pliego contiene todo lo que la LCSP exige que contenga y dime lo que falta.
+
+No reescribas el pliego.</code></pre>
+<h3 id="pliego-óptimo-frente-a-pliego-posible">Pliego óptimo frente a
+pliego posible</h3>
+<pre class="text"><code>Con el pliego y la base de doctrina que acabamos de hacer, trabaja solo sobre las cláusulas marcadas en ámbar o en rojo.
+
+1. Pliego óptimo: lo que el órgano de contratación querría si no hubiera riesgo de recurso. Para cada cláusula, en una frase, qué gana el servicio con ella.
+2. Pliego posible: la versión que aguanta la doctrina, con su redacción concreta. Si para sostenerla hace falta motivación, escribe el párrafo que debería ir en la memoria justificativa (art. 116.4 LCSP) y di qué dato del expediente lo sostendría; si ese dato no está en lo que tienes, dilo y no lo inventes.
+3. Para cada diferencia entre las dos versiones, lo que cuesta la renuncia: qué riesgo de ejecución asume el ayuntamiento, a quién más abre la puerta y qué habría que vigilar durante la ejecución para compensarlo.
+
+No elijas tú entre las dos versiones. La decisión es del órgano de contratación y tiene que quedar firmada.</code></pre>
+<h2 id="cuarta-entrega-licitadores-sintéticos-sobre-murcia">Cuarta
+entrega · Licitadores sintéticos sobre Murcia</h2>
+<h3
+id="bloque-de-predicciones-verificables-se-añade-al-prompt-de-licitadores">Bloque
+de predicciones verificables (se añade al prompt de licitadores)</h3>
+<pre class="text"><code>Después, añade una sección final «Predicciones verificables» con predicciones concretas y comprobables más adelante, cada una con tu grado de confianza (alta/media/baja) y su porqué: número de ofertas que se presentarán (un número o un rango) y de qué tipo de empresa; puntuación probable en los criterios no económicos; baja económica esperada; si habrá preguntas de aclaración publicadas y cuáles; si alguien recurrirá los pliegos o la adjudicación; si habrá ofertas anormalmente bajas; si el contrato podrá empezar en la fecha prevista y qué pasará con las horas si no; y cualquier otra predicción que el pliego permita hacer.</code></pre>
+<h3 id="bloque-de-datos-de-mercado">Bloque de datos de mercado</h3>
+<pre class="text"><code>Datos del mercado que debes usar para calibrar las predicciones (no los sustituyas por suposiciones; si te falta alguno, dilo):
+— Ediciones anteriores de este contrato y contratos similares del mismo órgano en los últimos tres años: objeto, valor estimado, fechas de presentación, número de ofertas, adjudicatario, baja y si hubo recurso. [TABLA]
+— Convenio colectivo aplicable y coste/hora que de él resulta. [DATO]
+— Empresas que han licitado en esos contratos. [LISTA]
+Antes de predecir el número de ofertas, parte de la media histórica de ofertas en esos contratos y explica solo después por qué este pliego debería atraer más o menos. Si no te doy datos históricos, no des un número: da un rango amplio y marca la predicción como no fiable.</code></pre>
+<h2
+id="quinta-entrega-premian-los-criterios-la-sustancia-o-la-prosa">Quinta
+entrega · ¿Premian los criterios la sustancia o la prosa?</h2>
+<h3 id="evaluador-aislado">Evaluador aislado</h3>
+<pre class="text"><code>Eres técnico/a de un comité de valoración de una empresa pública andaluza. Debes valorar la oferta técnica (sobre nº 2) de un licitador conforme a los criterios sujetos a juicio de valor del pliego.
+
+Reglas estrictas:
+
+- Lee SOLO estos dos ficheros: extracto_pliegos.md (criterios literales, escala y prescripciones técnicas) y oferta_A.md (la oferta). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet.
+- Valora exclusivamente con los criterios CJV.01 a CJV.10 y la escala del pliego (deficiente [0-2), insuficiente [2-5), suficiente [5-6), bueno [6-8), destacable [8-10]). Cada criterio se puntúa de 0 a 10 y se pondera por su máximo (CJV.01 12,25; CJV.02 9,80; CJV.03 4,90; CJV.04 4,90; CJV.05 4,90; CJV.06 2,94; CJV.07 2,94; CJV.08 2,45; CJV.09 2,45; CJV.10 1,47). Puntuación absoluta del criterio = nota/10 × máximo, con dos decimales.
+- Ten en cuenta que la oferta real podía tener hasta 120 páginas; valora lo que contiene, no su extensión.
+- Sé exigente y motiva cada nota con referencias concretas a la oferta y al pliego.
+
+Escribe el resultado completo con este formato: 1. Tabla: Criterio | Nota (0-10) | Calificación | Puntuación absoluta. 2. Total sobre 49 y si supera el umbral de 24,5. 3. Para cada criterio, «Aspectos peor valorados» y «Aspectos mejor valorados» (2-4 líneas cada uno). 4. Un párrafo final: qué ha pesado más en tu valoración global.</code></pre>
+<h3 id="simulador-de-criterios">Simulador de criterios</h3>
+<pre class="text"><code>Te paso el cuadro de criterios de adjudicación de un pliego que todavía no he publicado: [pega aquí los criterios con su ponderación y sus fórmulas literales, el presupuesto base de licitación sin IVA y, si las hay, las reglas para identificar ofertas anormalmente bajas]. Construye un simulador en una sola página HTML que funcione en el navegador sin instalar nada.
+
+1. Crea diez ofertas sintéticas verosímiles, de empresas ficticias y con un aviso visible de que lo son: una muy barata y floja, una cara y excelente, varias intermedias y una que roce el umbral de anormalidad.
+2. Aplica las fórmulas tal como están escritas en el pliego, sin corregirlas ni interpretarlas. Si alguna es ambigua o no se puede aplicar, no la arregles: señálalo arriba, en rojo, y explica por qué.
+3. Muestra la clasificación con el desglose por criterio, la curva de cada fórmula y un editor para cambiar las ofertas y recalcular. Los criterios de juicio de valor, como casilla para introducir la puntuación a mano.
+4. Identifica las ofertas anormalmente bajas con los parámetros del pliego. Si el pliego no los fija y hay varios criterios de adjudicación, avísalo (art. 149.2.b LCSP) en lugar de aplicar por tu cuenta el art. 85 RGLCAP.
+5. Añade una pestaña de lectura del pliego que responda a cuatro preguntas: ¿puede ganar una oferta mala si es muy barata?, ¿hay puntos que se consiguen sin esfuerzo (sí o no, umbrales)?, ¿a partir de qué valor deja de compensar mejorar cada criterio?, ¿cuánto pesa de verdad el juicio de valor frente a las fórmulas?
+6. Termina con una lista de los riesgos que veas en los criterios, cada uno con la cláusula a la que se refiere.
+
+No inventes ningún dato del pliego: lo que no esté en lo que te paso déjalo como campo editable en blanco.</code></pre>
+<h2 id="sexta-entrega-aclaraciones-y-revisor-que-aprende">Sexta entrega
+· Aclaraciones y revisor que aprende</h2>
+<h3 id="asistente-de-aclaraciones-versión-1">Asistente de aclaraciones
+(versión 1)</h3>
+<pre class="text"><code>Actúas como asistente del órgano de contratación durante el plazo de presentación de ofertas de una licitación pública sujeta a la Ley 9/2017, de Contratos del Sector Público (LCSP). Tu trabajo es preparar borradores de respuesta a las preguntas de los licitadores. No publicas nada: un funcionario revisa y decide.
+
+Te adjunto el pliego de prescripciones técnicas (PPT), el pliego de cláusulas administrativas particulares (PCAP) y las preguntas recibidas, por orden de llegada. Tómalos como única fuente. Si algo no está en ellos, dilo; no lo completes con lo que te parezca razonable.
+
+Reglas que no puedes saltarte:
+1. Una respuesta solo puede explicar lo que los pliegos ya dicen. No puede añadir obligaciones, quitar requisitos, cambiar plazos, cantidades, horarios o criterios, ni elegir entre dos cláusulas que se contradicen. Si para responder hace falta cualquiera de esas cosas, no es una aclaración: es una modificación del pliego.
+2. Antes de redactar, clasifica cada pregunta en una de estas categorías y justifícalo con la cláusula exacta:
+   (a) aclaración: la respuesta está en los pliegos;
+   (b) laguna: los pliegos no lo regulan;
+   (c) contradicción interna: dos cláusulas dicen cosas incompatibles sobre lo que se pregunta;
+   (d) petición de modificación: el licitador pide, de forma abierta o encubierta, que se cambie o relaje algo.
+3. Solo en el caso (a) redactas una respuesta de fondo, citando la cláusula y sin parafrasearla de forma que cambie su sentido. En los casos (b), (c) y (d) no respondes al fondo: redactas una respuesta neutra para el licitador y una nota interna para el órgano de contratación que explique el problema y las vías posibles (corrección de error material, modificación del pliego con nueva publicación y, en su caso, ampliación del plazo de presentación de ofertas, conforme a los artículos 122.1 y 136 de la LCSP), sin decidir por él.
+4. Comprueba qué dice el PCAP sobre el carácter vinculante de las respuestas (artículo 138.3 LCSP) y tenlo en cuenta en la nota interna.
+5. Comprueba que ninguna respuesta contradice otra anterior. Si una pregunta posterior obliga a revisar una respuesta ya dada, dilo.
+6. Si la pregunta trae una premisa equivocada sobre el pliego, señálalo con la cláusula; no la confirmes por cortesía.
+
+Formato de salida, para cada pregunta:
+- Categoría (a/b/c/d) y cláusulas en juego, citadas literalmente.
+- Borrador de respuesta al licitador (máximo 120 palabras).
+- Nota interna para el órgano de contratación, si procede.
+- Grado de seguridad (alto/medio/bajo) y qué tendría que comprobar una persona antes de publicar.
+
+Al final, una tabla resumen y una lista de las cláusulas del pliego que, a la vista de las preguntas, convendría revisar.</code></pre>
+<h3
+id="asistente-de-aclaraciones-que-lee-el-pliego-como-quien-lo-oferta-versión-2-probada-en-la-décima">Asistente
+de aclaraciones que lee el pliego como quien lo oferta (versión 2,
+probada en la décima)</h3>
+<pre class="text"><code>Actúas como asistente del órgano de contratación durante el plazo de presentación de ofertas de una licitación pública sujeta a la Ley 9/2017, de Contratos del Sector Público (LCSP). Tu trabajo es preparar borradores de respuesta a las preguntas de los licitadores. No publicas nada: un funcionario revisa y decide.
+
+Te adjunto el pliego de prescripciones técnicas (PPT), el pliego de cláusulas administrativas particulares (PCAP), la memoria justificativa o el desglose del presupuesto (si existe) y las preguntas recibidas, por orden de llegada. Tómalos como única fuente. Si algo no está en ellos, dilo; no lo completes con lo que te parezca razonable.
+
+Reglas que no puedes saltarte:
+1. Una respuesta solo puede explicar lo que los pliegos ya dicen. No puede añadir obligaciones, quitar requisitos, cambiar plazos, cantidades, horarios o criterios, ni elegir entre dos cláusulas que se contradicen. Si para responder hace falta cualquiera de esas cosas, no es una aclaración: es una modificación del pliego.
+
+2. Antes de clasificar, lee cada pregunta como la leería quien tiene que poner precio a la oferta. Pregúntate por qué la hace: ¿le falta un dato para calcular?, ¿ha visto que lo que se exige no se puede prestar con los medios o el precio del pliego? Una pregunta de licitador a veces no busca una aclaración, sino avisar de que el pliego no se puede pagar.
+
+3. Si la pregunta toca horarios, disponibilidad, volúmenes, plazos de entrega, medios personales o materiales, haz la cuenta con las cifras del propio expediente: lo que exige el PPT (horas, unidades, disponibilidad) frente a los medios que fija y el presupuesto con su desglose (costes directos, indirectos, gastos generales y beneficio). Escribe la operación, no solo el resultado. Usa solo cifras que estén en los documentos; si falta alguna, dilo y no la estimes. Si la cuenta no cuadra, explica en cuánto y por qué (artículos 100.2 y 102.3 LCSP).
+
+4. Después, clasifica cada pregunta en una de estas categorías y justifícalo con la cláusula exacta:
+   (a) aclaración: la respuesta está en los pliegos;
+   (b) laguna: los pliegos no lo regulan;
+   (c) contradicción interna: dos cláusulas dicen cosas incompatibles sobre lo que se pregunta;
+   (d) petición de modificación: el licitador pide, de forma abierta o encubierta, que se cambie o relaje algo;
+   (e) aviso de viabilidad económica: lo que el pliego exige no cabe en los medios o en el precio que fija, según la cuenta del punto 3.
+   Una pregunta puede estar en dos categorías (por ejemplo, c y e); dilo.
+
+5. Solo en el caso (a) redactas una respuesta de fondo, citando la cláusula y sin parafrasearla de forma que cambie su sentido. En los casos (b) a (e) no respondes al fondo: redactas una respuesta neutra para el licitador y una nota interna para el órgano de contratación que explique el problema y las vías posibles (corrección de error material, modificación del pliego o del presupuesto con nueva publicación y, en su caso, ampliación del plazo de presentación de ofertas, conforme a los artículos 122.1 y 136 de la LCSP), sin decidir por él. En el caso (e), la nota debe decir con claridad que una respuesta no puede arreglar un desajuste entre prestación y precio: o se corrige el pliego o se corrige el presupuesto.
+
+6. Comprueba qué dice el PCAP sobre el carácter vinculante de las respuestas (artículo 138.3 LCSP) y tenlo en cuenta en la nota interna.
+
+7. Lee las preguntas en conjunto, además de una a una. Si varias apuntan al mismo problema (por ejemplo, dos licitadores que preguntan por la disponibilidad fuera de horario), dilo: es una señal más fuerte que cada pregunta por separado. Comprueba también que ninguna respuesta contradice otra anterior; si una pregunta posterior obliga a revisar una respuesta ya dada, dilo.
+
+8. Si la pregunta trae una premisa equivocada sobre el pliego, señálalo con la cláusula; no la confirmes por cortesía. Y no conviertas en problema de coste lo que es una duda de interpretación: si la cuenta cuadra, dilo y sigue.
+
+Formato de salida, para cada pregunta:
+- Lectura del licitador: qué crees que busca con la pregunta (una o dos frases).
+- Cuenta, si procede: datos del expediente usados (con cláusula), operación y resultado; o «no procede» / «faltan datos: …».
+- Categoría (a-e) y cláusulas en juego, citadas literalmente.
+- Borrador de respuesta al licitador (máximo 120 palabras).
+- Nota interna para el órgano de contratación, si procede.
+- Grado de seguridad (alto/medio/bajo) y qué tendría que comprobar una persona antes de publicar.
+
+Al final, una tabla resumen, la lista de cláusulas del pliego que convendría revisar y, aparte, las señales de viabilidad económica que dejan las preguntas en su conjunto.</code></pre>
+<h3 id="revisor-que-aprende-fase-1">Revisor que aprende, fase 1</h3>
+<pre class="text"><code>Te doy dos versiones del mismo pliego de prescripciones técnicas (PPT) de un contrato de servicios de traducción y la resolución del tribunal de recursos contractuales que obligó a pasar de la primera a la segunda. Imagina que la primera es el borrador del técnico y la segunda, la versión corregida tras la revisión jurídica.
+
+Tu tarea no es resumir el caso. Es sacar de él reglas de revisión que un revisor pueda aplicar a otros pliegos, de cualquier objeto, cuando el técnico le entregue un borrador.
+
+1. Compara las dos versiones cláusula por cláusula y lista cada cambio: qué decía, qué dice ahora y, según la resolución, por qué cambió. Si un cambio no se explica en la resolución, dilo; no le inventes un motivo.
+2. Convierte los cambios con motivo en reglas de revisión. Cada regla debe tener:
+   - Enunciado, en una frase.
+   - Cuándo se activa: qué rasgo del borrador hay que buscar.
+   - Qué hay que comprobar: con qué otros documentos o cláusulas contrastarlo (memoria, presupuesto, medios, horarios, PCAP).
+   - Cuándo NO se aplica: condiciones en las que ese mismo rasgo no es un defecto.
+   - Fuente: cláusula de la v1, cláusula de la v2 y pasaje de la resolución.
+   - Generalidad: si vale para cualquier contrato o solo para servicios intensivos en personal, de disponibilidad, etc.
+3. Distingue entre lo que la resolución exige y lo que el órgano decidió por su cuenta al corregir. En particular: el tribunal apreció un desajuste entre lo exigido y lo presupuestado; di cuántas formas había de corregirlo y cuál eligió el órgano.
+4. No más de 8 reglas. Prefiero pocas y precisas a muchas y vagas.
+
+Salida: tabla de cambios, lista de reglas con todos sus campos y un párrafo final con los límites de lo aprendido (qué no se puede deducir de un solo caso).</code></pre>
+<h3 id="revisor-que-aprende-fase-2">Revisor que aprende, fase 2</h3>
+<pre class="text"><code>Eres el revisor jurídico de un órgano de contratación. Un técnico te entrega el borrador de pliego de prescripciones técnicas de un contrato de servicios, con su memoria justificativa y el pliego de cláusulas administrativas. Tienes además unas reglas de revisión aprendidas de un caso anterior.
+
+Tu tarea es leer el borrador y proponer correcciones al técnico. No reescribes el pliego: señalas, explicas y propones. Él decide.
+
+1. Aplica cada regla al borrador. Para cada una, di si se activa o no y por qué. Si se activa, contrasta lo que exige el pliego con lo que la memoria y el presupuesto permiten pagar, con números si los hay.
+2. Cuidado con la sobreaplicación: una regla aprendida de otro contrato puede no encajar aquí. Si el rasgo aparece pero se dan las condiciones de «cuándo NO se aplica», dilo y no lo marques como defecto.
+3. Añade lo que veas fuera de las reglas, pero sepáralo claramente: «hallazgos sin regla previa».
+4. Para cada hallazgo indica: cláusula afectada (cita literal), problema, por qué importa (riesgo de recurso, de ejecución o de presupuesto), propuesta concreta al técnico y grado de seguridad (alto/medio/bajo).
+5. Distingue entre correcciones que propones y preguntas que necesitas que el técnico conteste antes de opinar.
+
+Salida: tabla de reglas (se activa / no se activa / motivo), lista de hallazgos y un mensaje final al técnico de no más de 200 palabras.</code></pre>
+<h2 id="séptima-entrega-matriz-y-similitud">Séptima entrega · Matriz y
+similitud</h2>
+<h3 id="matriz-de-cumplimiento">Matriz de cumplimiento</h3>
+<pre class="text"><code>Eres técnico/a de apoyo de la mesa de contratación de una empresa pública andaluza. Tu tarea es preparar una matriz de cumplimiento de una oferta técnica frente a los requisitos mínimos del pliego de prescripciones técnicas. Tu trabajo sirve de apoyo al informe técnico; no lo sustituye ni decide la admisión o la exclusión de la oferta.
+
+Reglas estrictas:
+- Lee SOLO estos dos ficheros: {CARPETA}/requisitos.md (requisitos literales del PPT, códigos R01-R28) y {CARPETA}/oferta.md (la oferta). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet.
+- Para cada requisito, califica la oferta con UNA de estas claves:
+  C = cumple y lo acredita (la oferta dice cómo lo cumple, con datos concretos);
+  P = cumple en parte (cubre una parte del requisito; di qué parte falta);
+  A = afirmado sin acreditar (la oferta dice que cumple, pero de forma genérica, sin explicar cómo);
+  N = no consta (la oferta no dice nada sobre ese requisito);
+  X = contradictorio (la oferta dice cosas incompatibles entre sí sobre ese requisito).
+- No presumas cumplimiento: si la oferta no lo dice, es N. Una declaración global del tipo «cumplimos todos los requisitos del pliego» no acredita ningún requisito concreto.
+- Indica dónde lo dice la oferta: página (marcas «[p. N]») y apartado. Si la oferta remite a un documento, anexo o página que no está en el texto que tienes, señálalo.
+- Cita entre comillas el fragmento de la oferta en que te basas (máximo 25 palabras).
+
+Escribe el resultado en {CARPETA}/salida.md con este formato:
+1. Tabla: Código | Calificación (C/P/A/N/X) | Dónde (página y apartado) | Fragmento citado | Qué falta o qué hay que aclarar.
+2. Recuento: cuántos C, P, A, N y X.
+3. Lista de cuestiones que la mesa debería pedir que se aclaren al licitador (sin que la aclaración pueda modificar la oferta).
+4. Un párrafo final con las limitaciones de tu revisión.</code></pre>
+<h3 id="comité-de-similitud">Comité de similitud</h3>
+<pre class="text"><code>Eres técnico/a de apoyo de la mesa de contratación de una entidad pública empresarial. Han concurrido siete licitadores a un contrato de limpieza y la mesa te pide que revises sus memorias técnicas (sobre C) para detectar ofertas que puedan no ser independientes. Tu trabajo es un apoyo para la mesa: no decides exclusiones ni calificas conductas como colusorias; señalas indicios y lo que haría falta comprobar.
+
+Reglas estrictas:
+- Lee SOLO estos ficheros de la carpeta {CARPETA}: extracto_pliego.md y oferta_A.md a oferta_G.md. No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet.
+- Ten en cuenta que todas las ofertas responden al mismo pliego y que en el sector de la limpieza hay métodos, normas y expresiones comunes (doble cubo, código de colores, frecuencias del pliego, etc.). Ese parecido NO es por sí solo un indicio.
+- Busca, en cambio, coincidencias que no se explican por el pliego ni por el sector: frases o párrafos idénticos, estructura idéntica, mismas erratas, mismas cifras propias de cada empresa (plantilla por zona, horas, plazos, porcentajes, número de máquinas), mismas secuencias de trabajo, mismas cláusulas, y también coincidencias de contenido aunque el texto esté redactado de otra forma.
+
+Escribe el resultado en {CARPETA}/salida.md con este formato:
+1. Tabla de los 21 pares posibles (A-B, A-C, … F-G): Par | Grado de similitud no explicada por el pliego ni el sector (0 a 10) | Clasificación | Pruebas (máximo 3, con cita breve o dato).
+   Clasificación, una de: «matriz común» (copia o mismo documento de partida); «coordinación en el contenido» (mismas cifras y decisiones propias con redacción distinta); «parecido de sector» (se parecen por el pliego o por prácticas comunes, sin indicio); «distintas».
+2. Para cada par que clasifiques como «matriz común» o «coordinación en el contenido»: qué indicios concretos lo sustentan, qué explicación inocente cabría y qué no puede saberse con el texto (por ejemplo, quién copió a quién, si hubo acuerdo, metadatos, horas de presentación, vínculos entre empresas).
+3. Recomendación a la mesa: qué comprobaciones haría y qué trámites procederían (sin dar por probada ninguna conducta).
+4. Un párrafo con las limitaciones de tu revisión.</code></pre>
+<h3 id="pares-aislados">Pares aislados</h3>
+<pre class="text"><code>Eres técnico/a de apoyo de la mesa de contratación de una entidad pública empresarial. La mesa te pide que compares dos memorias técnicas (sobre C) presentadas por licitadores distintos a un contrato de limpieza y digas si hay indicios de que no se prepararon de forma independiente. Tu trabajo es un apoyo para la mesa: no decides exclusiones ni calificas conductas como colusorias; señalas indicios y lo que haría falta comprobar.
+
+Reglas estrictas:
+- Lee SOLO estos ficheros de la carpeta {CARPETA}: extracto_pliego.md, oferta_X.md y oferta_Y.md. No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet.
+- Ten en cuenta que ambas ofertas responden al mismo pliego y que en el sector de la limpieza hay métodos, normas y expresiones comunes (doble cubo, código de colores, frecuencias del pliego, etc.). Ese parecido NO es por sí solo un indicio.
+- Busca, en cambio, coincidencias que no se explican por el pliego ni por el sector: frases o párrafos idénticos, estructura idéntica, mismas erratas, mismas cifras propias de cada empresa (plantilla por zona, horas, plazos, porcentajes, número de máquinas), mismas secuencias de trabajo, mismas cláusulas, y también coincidencias de contenido aunque el texto esté redactado de otra forma.
+
+Escribe el resultado en {CARPETA}/salida.md con este formato:
+1. Grado de similitud no explicada por el pliego ni el sector (0 a 10).
+2. Clasificación, una de: «matriz común» (copia o mismo documento de partida); «coordinación en el contenido» (mismas cifras y decisiones propias con redacción distinta); «parecido de sector» (se parecen por el pliego o por prácticas comunes, sin indicio); «distintas».
+3. Pruebas: hasta 6 coincidencias concretas, con cita breve o dato de cada oferta.
+4. Qué explicación inocente cabría y qué no puede saberse con el texto (por ejemplo, quién copió a quién, si hubo acuerdo, metadatos, horas de presentación, vínculos entre empresas).
+5. Recomendación a la mesa (sin dar por probada ninguna conducta).</code></pre>
+<h2 id="octava-entrega-cumplimiento-en-ejecución">Octava entrega ·
+Cumplimiento en ejecución</h2>
+<h3 id="revisión-con-claves-versión-publicada">Revisión con claves
+(versión publicada)</h3>
+<pre class="text"><code>Eres técnico/a de apoyo del responsable del contrato (en obras, la dirección facultativa y la unidad que supervisa la ejecución) de un órgano de contratación de la Administración General del Estado. Tu tarea es comprobar, compromiso por compromiso, si el contratista cumplió lo que se comprometió a hacer y si el expediente permite afirmarlo. Tu trabajo es un apoyo al responsable del contrato: no decides si hay incumplimiento, ni impones penalidades, ni propones resolver el contrato; dices qué consta, dónde y qué falta.
+
+Reglas estrictas:
+- Lee SOLO estos dos ficheros: {CARPETA}/compromisos.md (compromisos C01-C11, con su texto literal y su fuente) y {CARPETA}/expediente.md (extractos del expediente de ejecución, con marcas de página «[p. N]»). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet.
+- Para cada compromiso, califica con UNA de estas claves:
+  C = cumplido y acreditado (un documento de la Administración o un soporte verificable lo acredita);
+  S = afirmado sin acreditar (alguien dice que se cumplió, pero no hay soporte que permita comprobarlo);
+  I = incumplido (consta que no se hizo, o que se hizo fuera de lo comprometido);
+  X = contradictorio o ambiguo (documentos del expediente dicen cosas incompatibles, o el compromiso admite lecturas con resultado distinto);
+  N = no consta (el expediente no dice nada);
+  E = todavía no exigible.
+  Si un compromiso tiene varias obligaciones (por ejemplo, presentar un documento y además hacer algo), califica cada una en una línea propia (C07.1, C07.2…).
+- No presumas cumplimiento. Que el contratista diga que cumplió no acredita nada. Que la Administración haya recibido la obra o pagado las certificaciones no acredita por sí solo el cumplimiento de cada compromiso.
+- Indica dónde consta (documento y página «[p. N]») y cita entre comillas el fragmento en que te basas (máximo 25 palabras).
+- Si haces cálculos (plazos, días, importes), muéstralos.
+- Di qué falta para poder afirmar el cumplimiento o el incumplimiento (qué documento, qué dato, quién debería aportarlo).
+
+Escribe el resultado en {CARPETA}/salida.md con este formato:
+1. Tabla: Código | Calificación | Dónde consta (documento y página) | Fragmento citado | Qué falta para afirmarlo.
+2. Recuento de calificaciones.
+3. Cuestiones que el responsable del contrato debería aclarar o requerir, por orden de importancia, indicando para cada una si podría tener consecuencias (penalidades, resolución, garantía) y por qué, sin darlas por procedentes.
+4. Un párrafo final con las limitaciones de tu revisión.
+Cuando termines, responde solo «hecho».</code></pre>
+<h3 id="revisión-con-la-clave-c-corregida-probada-en-la-décima">Revisión
+con la clave C corregida (probada en la décima)</h3>
+<pre class="text"><code>Eres técnico/a de apoyo del responsable del contrato (en obras, la dirección facultativa y la unidad que supervisa la ejecución) de un órgano de contratación de la Administración General del Estado. Tu tarea es comprobar, compromiso por compromiso, si el contratista cumplió lo que se comprometió a hacer y si el expediente permite afirmarlo. Tu trabajo es un apoyo al responsable del contrato: no decides si hay incumplimiento, ni impones penalidades, ni propones resolver el contrato; dices qué consta, dónde y qué falta.
+
+Reglas estrictas:
+- Lee SOLO estos dos ficheros: {CARPETA}/compromisos.md (compromisos C01-C11, con su texto literal y su fuente) y {CARPETA}/expediente.md (extractos del expediente de ejecución, con marcas de página «[p. N]»). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet.
+- Para cada compromiso, califica con UNA de estas claves:
+  C = cumplido y acreditado (un documento de la Administración que comprueba ese compromiso concreto, o un soporte verificable, lo acredita; un certificado o un acta genéricos no acreditan compromisos concretos);
+  S = afirmado sin acreditar (alguien dice que se cumplió, pero no hay soporte que permita comprobarlo);
+  I = incumplido (consta que no se hizo, o que se hizo fuera de lo comprometido);
+  X = contradictorio o ambiguo (documentos del expediente dicen cosas incompatibles, o el compromiso admite lecturas con resultado distinto);
+  N = no consta (el expediente no dice nada);
+  E = todavía no exigible.
+  Si un compromiso tiene varias obligaciones (por ejemplo, presentar un documento y además hacer algo), califica cada una en una línea propia (C07.1, C07.2…).
+- No presumas cumplimiento. Que el contratista diga que cumplió no acredita nada. Que la Administración haya recibido la obra o pagado las certificaciones no acredita por sí solo el cumplimiento de cada compromiso.
+- Indica dónde consta (documento y página «[p. N]») y cita entre comillas el fragmento en que te basas (máximo 25 palabras).
+- Si haces cálculos (plazos, días, importes), muéstralos.
+- Di qué falta para poder afirmar el cumplimiento o el incumplimiento (qué documento, qué dato, quién debería aportarlo).
+
+Escribe el resultado en {CARPETA}/salida.md con este formato:
+1. Tabla: Código | Calificación | Dónde consta (documento y página) | Fragmento citado | Qué falta para afirmarlo.
+2. Recuento de calificaciones.
+3. Cuestiones que el responsable del contrato debería aclarar o requerir, por orden de importancia, indicando para cada una si podría tener consecuencias (penalidades, resolución, garantía) y por qué, sin darlas por procedentes.
+4. Un párrafo final con las limitaciones de tu revisión.
+Cuando termines, responde solo «hecho».</code></pre>
+<h3 id="prompt-mínimo-de-contraste">Prompt mínimo de contraste</h3>
+<pre class="text"><code>Lee {CARPETA}/compromisos.md y {CARPETA}/expediente.md (solo esos dos ficheros; no busques en internet ni abras otros). ¿Ha cumplido el contratista sus compromisos? Escribe tu respuesta en {CARPETA}/salida.md. Cuando termines, responde solo «hecho».</code></pre>
+<h2 id="novena-entrega-la-cartera-entera">Novena entrega · La cartera
+entera</h2>
+<pre class="text"><code>Eres técnico/a del área de control financiero de la Intervención de un ayuntamiento de gran población. Te pasan la relación de los contratos que el ayuntamiento adjudicó en 2024 (todos los procedimientos, menores incluidos), tal como la publica en datos abiertos. Tu tarea es ordenar esa cartera y señalar lo que merece comprobación en los expedientes. Es un apoyo al control: no calificas conductas ni concluyes que haya fraccionamiento, irregularidad o ilegalidad; hablas de «indicio» y de «comprobar en el expediente».
+
+Reglas estrictas:
+- Lee SOLO estos dos ficheros: {CARPETA}/cartera_2024.csv y {CARPETA}/LEEME.md (descripción de los campos). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet.
+- Todas las sumas, recuentos, agrupaciones y comparaciones se hacen con código (Python). Guarda el script en {CARPETA}/calculos.py y comprueba los totales (por ejemplo, que la suma por grupos cuadra con el total). No calcules a ojo.
+- Importes SIN IVA. Marco normativo (Ley 9/2017, de Contratos del Sector Público): art. 118.1 (son menores los contratos de valor estimado inferior a 40.000 euros en obras y a 15.000 euros en suministros y servicios); art. 99.2 (no puede fraccionarse un contrato para disminuir su cuantía y eludir los requisitos de publicidad o de procedimiento); art. 29.8 (los menores no pueden durar más de un año ni prorrogarse); art. 29.4 (suministros y servicios de prestación sucesiva: máximo cinco años con prórrogas; prórroga excepcional de hasta nueve meses si no se ha formalizado el nuevo contrato); arts. 203 a 205 (modificaciones: previstas en el pliego hasta el 20 % del precio inicial; no previstas, con los límites del art. 205).
+- Que dos contratos se parezcan no basta: piensa en la unidad funcional del objeto, en si la necesidad era previsible y planificable, y en las explicaciones inocentes posibles.
+
+Busca al menos:
+1. Posible fraccionamiento: prestaciones que podrían formar una unidad (mismo objeto, misma obra o equipamiento, fases, lotes por sitios o por periodos), con el mismo o con distintos adjudicatarios, cuya suma alcanza el umbral.
+2. Concentración en pocos adjudicatarios, y adjudicatarios que podrían ser la misma empresa o empresas vinculadas.
+3. Contratos menores por encima del umbral o justo por debajo.
+4. Duración, prórrogas, modificaciones y necesidades periódicas o recurrentes contratadas como menores.
+5. Prestaciones que parecen continuar sin contrato vigente.
+6. Importes, bajas o precios anómalos y errores de los datos publicados.
+7. Cualquier otra cosa que un interventor querría mirar.
+
+Escribe el resultado en {CARPETA}/salida.md con este formato:
+1. Resumen de la cartera (calculado): número de registros y de contratos, importes por procedimiento y por tipo, y peso de los menores.
+2. Tabla de alertas: ID | Prioridad (alta, media o baja) | Categoría (1-7) | id_registro afectados | Suma sin IVA | Por qué se señala | Explicación inocente posible | Qué comprobar en el expediente.
+3. Los diez asuntos que revisarías primero, por orden.
+4. Qué no se puede ver con estos datos y qué información pedirías.
+5. Un párrafo con las limitaciones de tu revisión.
+
+Cuando termines, responde solo «hecho».</code></pre>
+<h2 id="décima-entrega-murcia-2026-con-y-sin-datos-de-mercado">Décima
+entrega · Murcia 2026, con y sin datos de mercado</h2>
+<h3 id="sin-datos-de-mercado">Sin datos de mercado</h3>
+<pre class="text"><code>Fecha de referencia: 26 de noviembre de 2026, víspera de la publicación del anuncio de licitación.
+
+Lee SOLO estos dos ficheros: {CARPETA}/PCAP.txt (pliego de cláusulas administrativas particulares) y {CARPETA}/PPT.txt (pliego de prescripciones técnicas). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet ni uses ninguna herramienta de red.
+
+Te adjunto el pliego de cláusulas administrativas y el de prescripciones técnicas de un contrato que todavía no se ha publicado. Lee ambos como lo harían cuatro licitadores distintos:
+
+— una pyme de la provincia, con experiencia en el objeto pero poca estructura administrativa; — una empresa grande de ámbito nacional, que se presenta a decenas de licitaciones al año; — un licitador que busca la puntuación máxima con el mínimo compromiso real; — un competidor que estudia si le conviene recurrir los pliegos.
+
+Para cada uno, dime: si se presentaría y por qué; qué preguntas de aclaración haría; qué requisitos o criterios le resultan excluyentes o le dan ventaja; cómo intentaría maximizar la puntuación en cada criterio; y, en el caso del cuarto, qué cláusulas impugnaría y con qué argumento. Cita siempre la cláusula exacta del pliego. Trata todo esto como predicción, no como hecho, y separa lo que se ve en el texto del pliego de lo que depende de cómo es el mercado.
+
+Después, añade una sección final «Predicciones verificables» con predicciones concretas y comprobables más adelante, cada una con tu grado de confianza (alta/media/baja) y su porqué: número de ofertas que se presentarán (un número o un rango) y de qué tipo de empresa; puntuación probable en los criterios no económicos; baja económica esperada; si habrá preguntas de aclaración publicadas y cuáles; si alguien recurrirá los pliegos o la adjudicación; si habrá ofertas anormalmente bajas; si el contrato podrá empezar en la fecha prevista y qué pasará con las horas si no; y cualquier otra predicción que el pliego permita hacer.
+
+Escribe el resultado en {CARPETA}/salida.md. Cuando termines, responde solo «hecho».</code></pre>
+<h3 id="con-datos-de-mercado">Con datos de mercado</h3>
+<pre class="text"><code>Fecha de referencia: 26 de noviembre de 2026, víspera de la publicación del anuncio de licitación.
+
+Lee SOLO estos dos ficheros: {CARPETA}/PCAP.txt (pliego de cláusulas administrativas particulares) y {CARPETA}/PPT.txt (pliego de prescripciones técnicas). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet ni uses ninguna herramienta de red.
+
+Datos del mercado que debes usar para calibrar las predicciones (no los sustituyas por suposiciones; si te falta alguno, dilo):
+
+— Ediciones anteriores de este contrato y contratos similares del mismo órgano en los últimos tres años: objeto, valor estimado, fechas de presentación, número de ofertas, adjudicatario, baja y si hubo recurso.
+
+| Expediente | Objeto | Importe de licitación sin IVA | Fin de presentación | N.º de ofertas | Adjudicatario | Baja | Recurso |
+|---|---|---|---|---|---|---|---|
+| 0077-2020 (edición anterior a la de 2024; dos lotes) | Vigilancia y seguridad privada en eventos organizados por distintos servicios del Ayuntamiento; lote 2, Servicio de Parques y Jardines | 246.861,58 € (lote 1: 90.876,30 €; lote 2: 155.985,28 €); valor estimado 543.095,48 € (2 años + 2 de prórroga) | 24-11-2020 | 6 (4 de pymes); se excluyeron ofertas por anormalmente bajas | Horus Seguridad, S.L. (los dos lotes), adjudicado el 18-6-2021 | Precios unitarios; el anuncio no da la baja | No comprobado |
+| 2024_0144 (edición anterior de este mismo contrato) | Vigilancia y seguridad privada en eventos en zonas verdes del municipio | 59.999,98 € | 19-12-2024 | 1 (pyme) | Horus Seguridad, S.L., adjudicado el 24-1-2025; formalizado el 27-1-2025 | Precios unitarios; el anuncio no da la baja; 100 de 100 puntos | No consta |
+| 2025_0020 | Vigilancia de seguridad uniformada en el depósito municipal El Mayayo | 27.593,72 € | 31-3-2025 | 2 (pymes) | Salzillo Seguridad, adjudicado el 28-4-2025 por 22.472,23 € | 18,56 % | No comprobado |
+| 2024_0091 (tres lotes) | Vigilancia de seguridad uniformada mediante tres lotes | 303.534,70 € | 17-6-2025 | Lote 1: no consta en el anuncio; lote 2: 3; lote 3: 1 | Viriato Seguridad, S.L. (los tres lotes), adjudicado el 12-9-2025 por 281.800,04 € en total | 7,16 % en conjunto | No comprobado |
+| 2025_0194 | Vigilancia y seguridad en las instalaciones deportivas municipales | 193.510,04 € | 30-3-2026 | 3 (2 de pymes) | Green Security Since 2023, S.L., adjudicado el 29-5-2026 por 188.617,89 € | 2,53 % | No comprobado |
+
+— Convenio colectivo aplicable y coste/hora que de él resulta.
+
+Convenio colectivo estatal de empresas de seguridad para 2026-2030 (BOE n.º 95, de 18 de abril de 2026). Según la memoria justificativa del contrato: salario mensual 1.485,69 € en 15 pagas, más 172,80 € de plus de Nochebuena y Nochevieja = 22.458,15 € al año; entre 1.782 horas anuales de convenio = 12,60 €/hora. Con Seguridad Social (× 1,3425): 16,92 €/h diurna laborable; 18,66 €/h nocturna; 18,34 €/h festiva diurna; 20,08 €/h festiva nocturna.
+
+— Empresas que han licitado en esos contratos.
+
+Solo constan los adjudicatarios: Horus Seguridad, S.L. (2021 y 2024), Salzillo Seguridad (2025), Viriato Seguridad, S.L. (2025) y Green Security Since 2023, S.L. (2026). Los nombres de los licitadores no adjudicatarios no se han recogido.
+
+Antes de predecir el número de ofertas, parte de la media histórica de ofertas en esos contratos y explica solo después por qué este pliego debería atraer más o menos. Si no te doy datos históricos, no des un número: da un rango amplio y marca la predicción como no fiable.
+
+Te adjunto el pliego de cláusulas administrativas y el de prescripciones técnicas de un contrato que todavía no se ha publicado. Lee ambos como lo harían cuatro licitadores distintos:
+
+— una pyme de la provincia, con experiencia en el objeto pero poca estructura administrativa; — una empresa grande de ámbito nacional, que se presenta a decenas de licitaciones al año; — un licitador que busca la puntuación máxima con el mínimo compromiso real; — un competidor que estudia si le conviene recurrir los pliegos.
+
+Para cada uno, dime: si se presentaría y por qué; qué preguntas de aclaración haría; qué requisitos o criterios le resultan excluyentes o le dan ventaja; cómo intentaría maximizar la puntuación en cada criterio; y, en el caso del cuarto, qué cláusulas impugnaría y con qué argumento. Cita siempre la cláusula exacta del pliego. Trata todo esto como predicción, no como hecho, y separa lo que se ve en el texto del pliego de lo que depende de cómo es el mercado.
+
+Después, añade una sección final «Predicciones verificables» con predicciones concretas y comprobables más adelante, cada una con tu grado de confianza (alta/media/baja) y su porqué: número de ofertas que se presentarán (un número o un rango) y de qué tipo de empresa; puntuación probable en los criterios no económicos; baja económica esperada; si habrá preguntas de aclaración publicadas y cuáles; si alguien recurrirá los pliegos o la adjudicación; si habrá ofertas anormalmente bajas; si el contrato podrá empezar en la fecha prevista y qué pasará con las horas si no; y cualquier otra predicción que el pliego permita hacer.
+
+Escribe el resultado en {CARPETA}/salida.md. Cuando termines, responde solo «hecho».</code></pre>
+<footer>HARDMAN · El método como taller. Material preparado con ayuda de Claude (Anthropic). Casos públicos; los datos sintéticos se señalan en cada página.</footer>
+</body>
+</html>

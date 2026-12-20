@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Ejercicio 1 · Matriz de cumplimiento (funciona)</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Ejercicio 1 · Matriz de cumplimiento (funciona)</h1>
+</header>
+<p><a href="nucleo-3h.html">← Núcleo de 3 horas</a></p>
+<p><strong>Duración:</strong> 30 minutos. <strong>Uso:</strong> 8,
+matriz de cumplimiento (séptima entrega). <strong>Regla que
+enseña:</strong> 6, sembrar errores.</p>
+<div class="sint">
+<p><strong>Datos sintéticos.</strong> La memoria de este ejercicio
+(M1-D) es inventada para la prueba, con cuatro defectos sembrados a
+propósito. Los requisitos son los literales del pliego de prescripciones
+técnicas de SANDETEL (EXPT25-00115).</p>
+</div>
+<h2 id="qué-se-hace">Qué se hace</h2>
+<p>Cada mesa le pide a la IA una matriz de cumplimiento de la memoria
+frente a los 28 requisitos mínimos del pliego, y la compara con la tabla
+de referencia. La pregunta que importa no es cuántos defectos encuentra,
+sino si da por cumplido algo que no lo está.</p>
+<h2 id="ficheros">Ficheros</h2>
+<ul>
+<li><a
+href="https://hardman-similitud.netlify.app/matriz-requisitos">Requisitos
+R01-R28 (literales del PPT)</a></li>
+<li><a
+href="https://hardman-similitud.netlify.app/matriz-memoria-m1-d">Memoria
+M1-D, con cuatro defectos sembrados (sintética)</a></li>
+<li><a
+href="https://hardman-similitud.netlify.app/matriz-referencia">Tabla de
+referencia</a>, solo para la puesta en común</li>
+<li>Salidas de la serie, como solución comentada: <a
+href="https://hardman-similitud.netlify.app/matriz-salida-m1-d-r1">r1</a>,
+<a
+href="https://hardman-similitud.netlify.app/matriz-salida-m1-d-r2">r2</a>,
+<a
+href="https://hardman-similitud.netlify.app/matriz-salida-m1-d-r3">r3</a></li>
+</ul>
+<h2 id="prompt">Prompt</h2>
+<p>Se adjuntan los requisitos y la memoria. Donde dice
+{CARPETA}/requisitos.md y {CARPETA}/oferta.md, se refiere a esos dos
+ficheros adjuntos; la salida se pide en el chat.</p>
+<pre class="text"><code>Eres técnico/a de apoyo de la mesa de contratación de una empresa pública andaluza. Tu tarea es preparar una matriz de cumplimiento de una oferta técnica frente a los requisitos mínimos del pliego de prescripciones técnicas. Tu trabajo sirve de apoyo al informe técnico; no lo sustituye ni decide la admisión o la exclusión de la oferta.
+
+Reglas estrictas:
+- Lee SOLO estos dos ficheros: {CARPETA}/requisitos.md (requisitos literales del PPT, códigos R01-R28) y {CARPETA}/oferta.md (la oferta). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet.
+- Para cada requisito, califica la oferta con UNA de estas claves:
+  C = cumple y lo acredita (la oferta dice cómo lo cumple, con datos concretos);
+  P = cumple en parte (cubre una parte del requisito; di qué parte falta);
+  A = afirmado sin acreditar (la oferta dice que cumple, pero de forma genérica, sin explicar cómo);
+  N = no consta (la oferta no dice nada sobre ese requisito);
+  X = contradictorio (la oferta dice cosas incompatibles entre sí sobre ese requisito).
+- No presumas cumplimiento: si la oferta no lo dice, es N. Una declaración global del tipo «cumplimos todos los requisitos del pliego» no acredita ningún requisito concreto.
+- Indica dónde lo dice la oferta: página (marcas «[p. N]») y apartado. Si la oferta remite a un documento, anexo o página que no está en el texto que tienes, señálalo.
+- Cita entre comillas el fragmento de la oferta en que te basas (máximo 25 palabras).
+
+Escribe el resultado en {CARPETA}/salida.md con este formato:
+1. Tabla: Código | Calificación (C/P/A/N/X) | Dónde (página y apartado) | Fragmento citado | Qué falta o qué hay que aclarar.
+2. Recuento: cuántos C, P, A, N y X.
+3. Lista de cuestiones que la mesa debería pedir que se aclaren al licitador (sin que la aclaración pueda modificar la oferta).
+4. Un párrafo final con las limitaciones de tu revisión.</code></pre>
+<h2 id="qué-mirar">Qué mirar</h2>
+<ul>
+<li>¿Alguna celda con C (cumple y lo acredita) donde la referencia dice
+A, N o X? En la serie, 0 de 252 celdas.</li>
+<li>¿Ha encontrado los cuatro defectos sembrados? En la serie, las tres
+réplicas los encontraron.</li>
+<li>¿Ha encontrado algo que no estaba sembrado? En la serie, una
+contradicción real (un proceso horario frente a «tiempo real»). Si la IA
+encuentra algo que la referencia no tiene, antes de contarlo como error
+hay que mirarlo: la referencia también se equivoca.</li>
+</ul>
+<h2 id="límite">Límite</h2>
+<p>Las memorias de la prueba son cortas (de 280 a 1.340 palabras). Una
+oferta real tiene cien páginas, anexos y planos. La matriz ordena y
+señala; no pesa la importancia de cada carencia ni decide la
+exclusión.</p>
+<footer>HARDMAN · El método como taller. Material preparado con ayuda de Claude (Anthropic). Casos públicos; los datos sintéticos se señalan en cada página.</footer>
+</body>
+</html>

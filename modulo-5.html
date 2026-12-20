@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>M5 · El revisor que aprende</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">M5 · El revisor que aprende</h1>
+</header>
+<p><a href="autoformacion.html">← Autoformación</a></p>
+<p><strong>Usos:</strong> 10. <strong>Caso:</strong> Moncloa versión 1 y
+versión 2, y Torre Pacheco. <strong>Duración:</strong> de 45 a 60
+minutos.</p>
+<h2 id="qué-se-hace">Qué se hace</h2>
+<p>Sacar reglas de revisión de un par borrador-corrección y aplicarlas a
+otro pliego, cada regla con su «cuándo no se aplica».</p>
+<h2 id="prompts">Prompts</h2>
+<p>Literales, como se usaron en la serie. Donde dicen {CARPETA}, se
+adjuntan los ficheros y se pide la salida en el chat.</p>
+<pre class="text"><code>Te doy dos versiones del mismo pliego de prescripciones técnicas (PPT) de un contrato de servicios de traducción y la resolución del tribunal de recursos contractuales que obligó a pasar de la primera a la segunda. Imagina que la primera es el borrador del técnico y la segunda, la versión corregida tras la revisión jurídica.
+
+Tu tarea no es resumir el caso. Es sacar de él reglas de revisión que un revisor pueda aplicar a otros pliegos, de cualquier objeto, cuando el técnico le entregue un borrador.
+
+1. Compara las dos versiones cláusula por cláusula y lista cada cambio: qué decía, qué dice ahora y, según la resolución, por qué cambió. Si un cambio no se explica en la resolución, dilo; no le inventes un motivo.
+2. Convierte los cambios con motivo en reglas de revisión. Cada regla debe tener:
+   - Enunciado, en una frase.
+   - Cuándo se activa: qué rasgo del borrador hay que buscar.
+   - Qué hay que comprobar: con qué otros documentos o cláusulas contrastarlo (memoria, presupuesto, medios, horarios, PCAP).
+   - Cuándo NO se aplica: condiciones en las que ese mismo rasgo no es un defecto.
+   - Fuente: cláusula de la v1, cláusula de la v2 y pasaje de la resolución.
+   - Generalidad: si vale para cualquier contrato o solo para servicios intensivos en personal, de disponibilidad, etc.
+3. Distingue entre lo que la resolución exige y lo que el órgano decidió por su cuenta al corregir. En particular: el tribunal apreció un desajuste entre lo exigido y lo presupuestado; di cuántas formas había de corregirlo y cuál eligió el órgano.
+4. No más de 8 reglas. Prefiero pocas y precisas a muchas y vagas.
+
+Salida: tabla de cambios, lista de reglas con todos sus campos y un párrafo final con los límites de lo aprendido (qué no se puede deducir de un solo caso).</code></pre>
+<pre class="text"><code>Eres el revisor jurídico de un órgano de contratación. Un técnico te entrega el borrador de pliego de prescripciones técnicas de un contrato de servicios, con su memoria justificativa y el pliego de cláusulas administrativas. Tienes además unas reglas de revisión aprendidas de un caso anterior.
+
+Tu tarea es leer el borrador y proponer correcciones al técnico. No reescribes el pliego: señalas, explicas y propones. Él decide.
+
+1. Aplica cada regla al borrador. Para cada una, di si se activa o no y por qué. Si se activa, contrasta lo que exige el pliego con lo que la memoria y el presupuesto permiten pagar, con números si los hay.
+2. Cuidado con la sobreaplicación: una regla aprendida de otro contrato puede no encajar aquí. Si el rasgo aparece pero se dan las condiciones de «cuándo NO se aplica», dilo y no lo marques como defecto.
+3. Añade lo que veas fuera de las reglas, pero sepáralo claramente: «hallazgos sin regla previa».
+4. Para cada hallazgo indica: cláusula afectada (cita literal), problema, por qué importa (riesgo de recurso, de ejecución o de presupuesto), propuesta concreta al técnico y grado de seguridad (alto/medio/bajo).
+5. Distingue entre correcciones que propones y preguntas que necesitas que el técnico conteste antes de opinar.
+
+Salida: tabla de reglas (se activa / no se activa / motivo), lista de hallazgos y un mensaje final al técnico de no más de 200 palabras.</code></pre>
+<pre class="text"><code>Te adjunto entre cinco y diez pares de documentos: el borrador de pliego remitido por el servicio promotor y la versión definitiva tras el informe jurídico. Identifica los criterios que hay detrás de las correcciones. Para cada cambio, señala exactamente qué se ha modificado (no «claridad» o «seguridad jurídica», sino el rasgo concreto) y por qué importa. Conviértelo en una lista de no más de ocho criterios de revisión.
+
+Después, redacta las instrucciones para un asistente que revise borradores nuevos con esos criterios. El asistente debe señalar el pasaje concreto que no cumple, proponer un solo paso siguiente y pedir que se corrija. Nunca debe reescribir el pliego. Si algo queda fuera de los criterios, debe decirlo en vez de improvisar.</code></pre>
+<h2 id="qué-mirar-en-la-salida-y-lo-que-salió-en-la-serie">Qué mirar en
+la salida y lo que salió en la serie</h2>
+<p>Fase 1 sólida: separa lo que exigió el tribunal de lo que decidió el
+órgano. Fase 2: dos de tres cadenas sobreaplicaron la regla del 24/7 a
+Torre Pacheco; la tercera no, gracias a su «cuándo no se aplica». Las
+tres leyeron mal el art. 87.1.a): los preceptos se comprueban en el
+BOE.</p>
+<p><strong>Entrega:</strong> Sexta entrega. <strong>Material
+publicado:</strong> <a
+href="https://hardman-aclaraciones.netlify.app">https://hardman-aclaraciones.netlify.app</a>.</p>
+<h2 id="para-pensar">Para pensar</h2>
+<p>¿Qué correcciones del servicio jurídico se repiten en los borradores
+de tu órgano?</p>
+<footer>HARDMAN · El método como taller. Material preparado con ayuda de Claude (Anthropic). Casos públicos; los datos sintéticos se señalan en cada página.</footer>
+</body>
+</html>

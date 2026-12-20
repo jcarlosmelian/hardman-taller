@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>M6 · Laboratorio de controles</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">M6 · Laboratorio de controles</h1>
+</header>
+<p><a href="autoformacion.html">← Autoformación</a></p>
+<p><strong>Usos:</strong> Las ocho reglas. <strong>Caso:</strong>
+Cartera reducida de Zaragoza (ejercicio 4). <strong>Duración:</strong>
+de 45 a 60 minutos.</p>
+<h2 id="qué-se-hace">Qué se hace</h2>
+<p>Practicar los controles con un caso pequeño: réplicas, línea base sin
+IA, cuentas en código, semillas verdaderas y falsos positivos, prompt
+mínimo de contraste.</p>
+<h2 id="prompts">Prompts</h2>
+<p>Literales, como se usaron en la serie. Donde dicen {CARPETA}, se
+adjuntan los ficheros y se pide la salida en el chat.</p>
+<pre class="text"><code>Eres técnico/a del área de control financiero de la Intervención de un ayuntamiento de gran población. Te pasan la relación de los contratos que el ayuntamiento adjudicó en 2024 (todos los procedimientos, menores incluidos), tal como la publica en datos abiertos. Tu tarea es ordenar esa cartera y señalar lo que merece comprobación en los expedientes. Es un apoyo al control: no calificas conductas ni concluyes que haya fraccionamiento, irregularidad o ilegalidad; hablas de «indicio» y de «comprobar en el expediente».
+
+Reglas estrictas:
+- Lee SOLO estos dos ficheros: {CARPETA}/cartera_2024.csv y {CARPETA}/LEEME.md (descripción de los campos). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet.
+- Todas las sumas, recuentos, agrupaciones y comparaciones se hacen con código (Python). Guarda el script en {CARPETA}/calculos.py y comprueba los totales (por ejemplo, que la suma por grupos cuadra con el total). No calcules a ojo.
+- Importes SIN IVA. Marco normativo (Ley 9/2017, de Contratos del Sector Público): art. 118.1 (son menores los contratos de valor estimado inferior a 40.000 euros en obras y a 15.000 euros en suministros y servicios); art. 99.2 (no puede fraccionarse un contrato para disminuir su cuantía y eludir los requisitos de publicidad o de procedimiento); art. 29.8 (los menores no pueden durar más de un año ni prorrogarse); art. 29.4 (suministros y servicios de prestación sucesiva: máximo cinco años con prórrogas; prórroga excepcional de hasta nueve meses si no se ha formalizado el nuevo contrato); arts. 203 a 205 (modificaciones: previstas en el pliego hasta el 20 % del precio inicial; no previstas, con los límites del art. 205).
+- Que dos contratos se parezcan no basta: piensa en la unidad funcional del objeto, en si la necesidad era previsible y planificable, y en las explicaciones inocentes posibles.
+
+Busca al menos:
+1. Posible fraccionamiento: prestaciones que podrían formar una unidad (mismo objeto, misma obra o equipamiento, fases, lotes por sitios o por periodos), con el mismo o con distintos adjudicatarios, cuya suma alcanza el umbral.
+2. Concentración en pocos adjudicatarios, y adjudicatarios que podrían ser la misma empresa o empresas vinculadas.
+3. Contratos menores por encima del umbral o justo por debajo.
+4. Duración, prórrogas, modificaciones y necesidades periódicas o recurrentes contratadas como menores.
+5. Prestaciones que parecen continuar sin contrato vigente.
+6. Importes, bajas o precios anómalos y errores de los datos publicados.
+7. Cualquier otra cosa que un interventor querría mirar.
+
+Escribe el resultado en {CARPETA}/salida.md con este formato:
+1. Resumen de la cartera (calculado): número de registros y de contratos, importes por procedimiento y por tipo, y peso de los menores.
+2. Tabla de alertas: ID | Prioridad (alta, media o baja) | Categoría (1-7) | id_registro afectados | Suma sin IVA | Por qué se señala | Explicación inocente posible | Qué comprobar en el expediente.
+3. Los diez asuntos que revisarías primero, por orden.
+4. Qué no se puede ver con estos datos y qué información pedirías.
+5. Un párrafo con las limitaciones de tu revisión.
+
+Cuando termines, responde solo «hecho».</code></pre>
+<h2 id="qué-mirar-en-la-salida-y-lo-que-salió-en-la-serie">Qué mirar en
+la salida y lo que salió en la serie</h2>
+<p>Que cada control responda a una pregunta: ¿es estable? (réplicas),
+¿aporta algo? (línea base), ¿cuadran los números? (código), ¿encuentra
+lo que hay? (semillas), ¿se inventa lo que no hay? (falsos
+positivos).</p>
+<p><strong>Entrega:</strong> Todas las entregas; las <a
+href="reglas.html">ocho reglas</a>. <strong>Material publicado:</strong>
+<a
+href="https://hardman-cartera.netlify.app">https://hardman-cartera.netlify.app</a>.</p>
+<h2 id="para-pensar">Para pensar</h2>
+<p>Diseña la comprobación de tu uso antes que el uso: ¿qué semilla
+pondrías y qué falso positivo?</p>
+<footer>HARDMAN · El método como taller. Material preparado con ayuda de Claude (Anthropic). Casos públicos; los datos sintéticos se señalan en cada página.</footer>
+</body>
+</html>

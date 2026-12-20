@@ -1,0 +1,361 @@
+[
+ {
+  "categoria": "A mismo adjudicatario, tipo y servicio",
+  "prioridad": "alta",
+  "ids": [
+   "6473",
+   "6556",
+   "6658"
+  ],
+  "n": 3,
+  "suma": 16490.0,
+  "umbral": 15000,
+  "motivo": "B50734185 Servicios SERVICIO DE INFRAESTRUCTURA VERDE"
+ },
+ {
+  "categoria": "A mismo adjudicatario, tipo y servicio",
+  "prioridad": "alta",
+  "ids": [
+   "6555",
+   "6741",
+   "6813",
+   "6814"
+  ],
+  "n": 4,
+  "suma": 47695.13,
+  "umbral": 15000,
+  "motivo": "J56904931 Servicios SERVICIO DE CULTURA"
+ },
+ {
+  "categoria": "A mismo adjudicatario, tipo y servicio",
+  "prioridad": "alta",
+  "ids": [
+   "6745",
+   "6871",
+   "6895"
+  ],
+  "n": 3,
+  "suma": 56896.3,
+  "umbral": 40000,
+  "motivo": "A50004829 Obras SERVICIO DE CONSERVACIÓN DE ARQUITECTURA"
+ },
+ {
+  "categoria": "B mismo adjudicatario y tipo",
+  "prioridad": "media",
+  "ids": [
+   "6534",
+   "6743"
+  ],
+  "n": 2,
+  "suma": 42700.0,
+  "umbral": 40000,
+  "motivo": "B22409577 Obras"
+ },
+ {
+  "categoria": "C mismo servicio y objeto parecido",
+  "prioridad": "media",
+  "ids": [
+   "6473",
+   "6556",
+   "6658"
+  ],
+  "n": 3,
+  "suma": 16490.0,
+  "umbral": 15000,
+  "motivo": "SERVICIO DE INFRAESTRUCTURA VERDE Servicios"
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6503"
+  ],
+  "n": 1,
+  "suma": 14500.0,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6525"
+  ],
+  "n": 1,
+  "suma": 14875.0,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6526"
+  ],
+  "n": 1,
+  "suma": 14999.0,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6601"
+  ],
+  "n": 1,
+  "suma": 38000.0,
+  "umbral": 40000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6541"
+  ],
+  "n": 1,
+  "suma": 14892.0,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6579"
+  ],
+  "n": 1,
+  "suma": 14737.18,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6558"
+  ],
+  "n": 1,
+  "suma": 14880.0,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6586"
+  ],
+  "n": 1,
+  "suma": 38350.04,
+  "umbral": 40000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6533"
+  ],
+  "n": 1,
+  "suma": 13750.0,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6562"
+  ],
+  "n": 1,
+  "suma": 13900.0,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6589"
+  ],
+  "n": 1,
+  "suma": 14124.29,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6631"
+  ],
+  "n": 1,
+  "suma": 14999.0,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6758"
+  ],
+  "n": 1,
+  "suma": 39990.0,
+  "umbral": 40000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6780"
+  ],
+  "n": 1,
+  "suma": 14996.8,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6820"
+  ],
+  "n": 1,
+  "suma": 38515.19,
+  "umbral": 40000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6865"
+  ],
+  "n": 1,
+  "suma": 13500.0,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6852"
+  ],
+  "n": 1,
+  "suma": 14998.97,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6813"
+  ],
+  "n": 1,
+  "suma": 13822.0,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6907"
+  ],
+  "n": 1,
+  "suma": 14990.0,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6947"
+  ],
+  "n": 1,
+  "suma": 14450.0,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6981"
+  ],
+  "n": 1,
+  "suma": 14868.0,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "E entre el 90 y el 100 % del umbral",
+  "prioridad": "baja",
+  "ids": [
+   "6955"
+  ],
+  "n": 1,
+  "suma": 14200.0,
+  "umbral": 15000,
+  "motivo": ""
+ },
+ {
+  "categoria": "F concentración en un adjudicatario",
+  "prioridad": "info",
+  "ids": [
+   "6473",
+   "6556",
+   "6658"
+  ],
+  "n": 3,
+  "suma": 16490.0,
+  "umbral": 15000,
+  "motivo": "B50734185"
+ },
+ {
+  "categoria": "F concentración en un adjudicatario",
+  "prioridad": "info",
+  "ids": [
+   "6555",
+   "6741",
+   "6813",
+   "6814"
+  ],
+  "n": 4,
+  "suma": 47695.13,
+  "umbral": 15000,
+  "motivo": "J56904931"
+ },
+ {
+  "categoria": "F concentración en un adjudicatario",
+  "prioridad": "info",
+  "ids": [
+   "6534",
+   "6743"
+  ],
+  "n": 2,
+  "suma": 42700.0,
+  "umbral": 15000,
+  "motivo": "B22409577"
+ },
+ {
+  "categoria": "F concentración en un adjudicatario",
+  "prioridad": "info",
+  "ids": [
+   "6745",
+   "6871",
+   "6895"
+  ],
+  "n": 3,
+  "suma": 56896.3,
+  "umbral": 15000,
+  "motivo": "A50004829"
+ }
+]

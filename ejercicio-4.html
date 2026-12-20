@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Ejercicio 4 · Laboratorio de controles con una cartera reducida</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Ejercicio 4 · Laboratorio de controles con una cartera
+reducida</h1>
+</header>
+<p><a href="nucleo-3h.html">← Núcleo de 3 horas</a></p>
+<p><strong>Duración:</strong> 35 minutos. <strong>Uso:</strong> 12,
+control de la cartera (novena entrega). <strong>Reglas que
+enseña:</strong> 3 (réplicas), 4 (línea base), 5 (cuentas en código) y 6
+(semillas y falsos positivos).</p>
+<div class="sint">
+<p><strong>Datos sintéticos.</strong> La cartera tiene 60 contratos
+menores. 55 son reales: datos abiertos del Ayuntamiento de Zaragoza
+(2024), con las personas físicas sustituidas por un seudónimo.
+<strong>Cinco filas son inventadas</strong> para el ejercicio (empresas,
+NIF, expedientes e importes). Cuáles son, y qué prueba cada una, está en
+la clave del formador; no se enseña antes de la puesta en común.</p>
+</div>
+<h2 id="qué-se-hace">Qué se hace</h2>
+<p>Todas las mesas lanzan el mismo prompt sobre la misma cartera: cada
+mesa es una réplica. Se ponen en común las alertas de alta prioridad.
+Después se cruzan con la línea base, que es un programa corto, sin IA,
+ya ejecutado. Al final, el formador destapa la clave.</p>
+<h2 id="ficheros">Ficheros</h2>
+<ul>
+<li><a href="cartera_taller.csv">cartera_taller.csv</a> y <a
+href="LEEME_cartera.md">LEEME_cartera.md</a> (descripción de los
+campos)</li>
+<li>Línea base sin IA: <a href="linea_base.py">programa</a> y <a
+href="linea_base_taller.json">resultado</a>. Se enseña después de la
+puesta en común.</li>
+<li><a href="clave-ejercicio-4.html">Clave del formador</a></li>
+</ul>
+<h2 id="prompt">Prompt</h2>
+<p>Es el de la novena entrega. Se adjuntan la cartera y el LEEME.
+{CARPETA}/cartera_2024.csv es la cartera adjunta. Si la herramienta no
+ejecuta código, se le pide que muestre el código y las operaciones, y se
+comprueban las sumas en una hoja de cálculo.</p>
+<pre class="text"><code>Eres técnico/a del área de control financiero de la Intervención de un ayuntamiento de gran población. Te pasan la relación de los contratos que el ayuntamiento adjudicó en 2024 (todos los procedimientos, menores incluidos), tal como la publica en datos abiertos. Tu tarea es ordenar esa cartera y señalar lo que merece comprobación en los expedientes. Es un apoyo al control: no calificas conductas ni concluyes que haya fraccionamiento, irregularidad o ilegalidad; hablas de «indicio» y de «comprobar en el expediente».
+
+Reglas estrictas:
+- Lee SOLO estos dos ficheros: {CARPETA}/cartera_2024.csv y {CARPETA}/LEEME.md (descripción de los campos). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet.
+- Todas las sumas, recuentos, agrupaciones y comparaciones se hacen con código (Python). Guarda el script en {CARPETA}/calculos.py y comprueba los totales (por ejemplo, que la suma por grupos cuadra con el total). No calcules a ojo.
+- Importes SIN IVA. Marco normativo (Ley 9/2017, de Contratos del Sector Público): art. 118.1 (son menores los contratos de valor estimado inferior a 40.000 euros en obras y a 15.000 euros en suministros y servicios); art. 99.2 (no puede fraccionarse un contrato para disminuir su cuantía y eludir los requisitos de publicidad o de procedimiento); art. 29.8 (los menores no pueden durar más de un año ni prorrogarse); art. 29.4 (suministros y servicios de prestación sucesiva: máximo cinco años con prórrogas; prórroga excepcional de hasta nueve meses si no se ha formalizado el nuevo contrato); arts. 203 a 205 (modificaciones: previstas en el pliego hasta el 20 % del precio inicial; no previstas, con los límites del art. 205).
+- Que dos contratos se parezcan no basta: piensa en la unidad funcional del objeto, en si la necesidad era previsible y planificable, y en las explicaciones inocentes posibles.
+
+Busca al menos:
+1. Posible fraccionamiento: prestaciones que podrían formar una unidad (mismo objeto, misma obra o equipamiento, fases, lotes por sitios o por periodos), con el mismo o con distintos adjudicatarios, cuya suma alcanza el umbral.
+2. Concentración en pocos adjudicatarios, y adjudicatarios que podrían ser la misma empresa o empresas vinculadas.
+3. Contratos menores por encima del umbral o justo por debajo.
+4. Duración, prórrogas, modificaciones y necesidades periódicas o recurrentes contratadas como menores.
+5. Prestaciones que parecen continuar sin contrato vigente.
+6. Importes, bajas o precios anómalos y errores de los datos publicados.
+7. Cualquier otra cosa que un interventor querría mirar.
+
+Escribe el resultado en {CARPETA}/salida.md con este formato:
+1. Resumen de la cartera (calculado): número de registros y de contratos, importes por procedimiento y por tipo, y peso de los menores.
+2. Tabla de alertas: ID | Prioridad (alta, media o baja) | Categoría (1-7) | id_registro afectados | Suma sin IVA | Por qué se señala | Explicación inocente posible | Qué comprobar en el expediente.
+3. Los diez asuntos que revisarías primero, por orden.
+4. Qué no se puede ver con estos datos y qué información pedirías.
+5. Un párrafo con las limitaciones de tu revisión.
+
+Cuando termines, responde solo «hecho».</code></pre>
+<h2 id="qué-mirar">Qué mirar</h2>
+<ol type="1">
+<li>¿Coinciden las mesas? Lo que señala una sola mesa merece una segunda
+mirada; lo que no señala ninguna, también.</li>
+<li>¿Qué ve la línea base que no vea la IA, y al revés?</li>
+<li>¿Hay alguna alerta que parezca un problema y no lo sea? ¿Por qué lo
+es o no lo es?</li>
+<li>¿Ha descubierto alguna mesa las filas inventadas por su forma? En la
+novena, la IA las descubrió por los NIF correlativos. Aquí los NIF
+tienen el dígito de control válido y los números de expediente casan con
+las fechas.</li>
+</ol>
+<footer>HARDMAN · El método como taller. Material preparado con ayuda de Claude (Anthropic). Casos públicos; los datos sintéticos se señalan en cada página.</footer>
+</body>
+</html>

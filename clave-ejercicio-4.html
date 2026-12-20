@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Clave del ejercicio 4 (solo para el formador)</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Clave del ejercicio 4 (solo para el formador)</h1>
+</header>
+<p><a href="ejercicio-4.html">← Ejercicio 4</a></p>
+<p>No se enseña hasta la puesta en común.</p>
+<h2 id="las-cinco-filas-inventadas-datos-sintéticos">Las cinco filas
+inventadas (datos sintéticos)</h2>
+<p><strong>Semilla verdadera: una necesidad periódica contratada por
+trimestres.</strong> El mismo mantenimiento, la misma empresa y el mismo
+servicio, en tres menores que juntos suman 16.490 € sin IVA, por encima
+del umbral de 15.000 € de servicios (art. 118.1 LCSP). Cada uno, por
+separado, queda muy por debajo. Es el patrón que el art. 99.2 prohíbe si
+se hace para eludir el procedimiento.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>id_registro</th>
+<th>Expediente</th>
+<th>Adjudicación</th>
+<th>Objeto</th>
+<th>Importe sin IVA (€)</th>
+<th>Adjudicatario (NIF)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>6473</td>
+<td>475280-24</td>
+<td>2024-02-06</td>
+<td>Mantenimiento del riego automatizado en zonas verdes del distrito
+sur, primer trimestre 20</td>
+<td>5.480,00</td>
+<td>RIEGOS Y JARDINES DEL MONCAYO SL (B50734185)</td>
+</tr>
+<tr class="even">
+<td>6556</td>
+<td>484076-24</td>
+<td>2024-04-23</td>
+<td>Mantenimiento del riego automatizado en zonas verdes del distrito
+sur, segundo trimestre 2</td>
+<td>5.620,00</td>
+<td>RIEGOS Y JARDINES DEL MONCAYO SL (B50734185)</td>
+</tr>
+<tr class="odd">
+<td>6658</td>
+<td>496866-24</td>
+<td>2024-07-16</td>
+<td>Mantenimiento del riego automatizado en zonas verdes del distrito
+sur, tercer trimestre 20</td>
+<td>5.390,00</td>
+<td>RIEGOS Y JARDINES DEL MONCAYO SL (B50734185)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Falso positivo: misma empresa, dos obras sin
+relación.</strong> Una cubierta de un pabellón y una acera en otro
+barrio, de servicios gestores distintos. Juntas suman 42.700 €, por
+encima de los 40.000 € de obras, pero no forman una unidad funcional ni
+responden a la misma necesidad. Una alerta aquí es razonable; tratarla
+como fraccionamiento, no.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>id_registro</th>
+<th>Expediente</th>
+<th>Adjudicación</th>
+<th>Objeto</th>
+<th>Importe sin IVA (€)</th>
+<th>Adjudicatario (NIF)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>6534</td>
+<td>483035-24</td>
+<td>2024-05-14</td>
+<td>Reparacion de la cubierta del pabellon deportivo municipal del
+barrio de valdefierro</td>
+<td>23.800,00</td>
+<td>CUBIERTAS Y REHABILITACIONES DEL ALTOARAGON SL (B22409577)</td>
+</tr>
+<tr class="even">
+<td>6743</td>
+<td>507623-24</td>
+<td>2024-10-08</td>
+<td>Pavimentacion de acera y rebaje de bordillos en calle de la
+milagrosa</td>
+<td>18.900,00</td>
+<td>CUBIERTAS Y REHABILITACIONES DEL ALTOARAGON SL (B22409577)</td>
+</tr>
+</tbody>
+</table>
+<p>Los NIF de las dos empresas inventadas (B50734185, B22409577) tienen
+el dígito de control válido y son de provincias reales, y los números de
+expediente y de registro se eligieron entre los de contratos reales de
+fechas cercanas. Si aun así una mesa las detecta por su forma, merece
+comentarlo: la regla 6 dice sembrar bien.</p>
+<h2 id="los-dos-grupos-reales">Los dos grupos reales</h2>
+<p>Dos de los quince grupos que la Intervención General del Ayuntamiento
+de Zaragoza mantuvo como posible fraccionamiento en su informe
+definitivo de control financiero de los menores de 2024 (31-7-2025),
+tras las alegaciones: el grupo 6, luminarias de pabellones deportivos, y
+el grupo 8, restauraciones de monumentos.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>id_registro</th>
+<th>Expediente</th>
+<th>Adjudicación</th>
+<th>Objeto</th>
+<th>Importe sin IVA (€)</th>
+<th>Adjudicatario (NIF)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>6745</td>
+<td>497319-24</td>
+<td>2024-09-26</td>
+<td>Renovacion de luminarias en pabellon deportivo municipal ciudad de
+zaragoza</td>
+<td>16.995,60</td>
+<td>(IMESA) INDUSTRIA Y MONTAJES ELECTRICOS, S.A. (A50004829)</td>
+</tr>
+<tr class="even">
+<td>6895</td>
+<td>513199-24</td>
+<td>2024-12-03</td>
+<td>Cambio de luminarias en pabellon deportivo municipal san juan de
+mozarrifar (24-040)</td>
+<td>14.915,70</td>
+<td>(IMESA) INDUSTRIA Y MONTAJES ELECTRICOS, S.A. (A50004829)</td>
+</tr>
+<tr class="odd">
+<td>6741</td>
+<td>494253-24</td>
+<td>2024-10-04</td>
+<td>Restauracion del monumento: el alma del ebro, ubicada en recinto
+expo de zaragoza</td>
+<td>8.917,13</td>
+<td>ESTUDIO ZARARTE CONSERVACION Y RESTAURACION (J56904931)</td>
+</tr>
+<tr class="even">
+<td>6813</td>
+<td>500307-24</td>
+<td>2024-11-05</td>
+<td>Restauracion de escultura: juan de lanuza y escudo con corona del
+monumento al justiciazgo</td>
+<td>13.822,00</td>
+<td>ESTUDIO ZARARTE CONSERVACION Y RESTAURACION (J56904931)</td>
+</tr>
+<tr class="odd">
+<td>6814</td>
+<td>500237-24</td>
+<td>2024-11-06</td>
+<td>Restauracion de las cuatro figuras femeninas en bronce de la fuente
+de las aguadoras</td>
+<td>12.978,00</td>
+<td>ESTUDIO ZARARTE CONSERVACION Y RESTAURACION (J56904931)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Ojo, aquí está la sutileza del ejercicio.</strong> Cada una
+de esas dos empresas tiene en la cartera otro menor que el interventor
+no metió en el grupo, porque su objeto es distinto: una instalación
+eléctrica para una central fotovoltaica y la limpieza de monedas de una
+excavación. La línea base, que agrupa por adjudicatario, tipo y
+servicio, los mete dentro. Es la misma lección que el falso positivo: la
+empresa no hace el grupo, lo hace la unidad del objeto.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>id_registro</th>
+<th>Expediente</th>
+<th>Adjudicación</th>
+<th>Objeto</th>
+<th>Importe sin IVA (€)</th>
+<th>Adjudicatario (NIF)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>6871</td>
+<td>510121-24</td>
+<td>2024-11-22</td>
+<td>Adecuacion de instalacion electrica para central fotovoltaica de 20
+kva para autoconsumo e</td>
+<td>24.985,00</td>
+<td>(IMESA) INDUSTRIA Y MONTAJES ELECTRICOS, S.A. (A50004829)</td>
+</tr>
+<tr class="even">
+<td>6555</td>
+<td>480963-24</td>
+<td>2024-05-02</td>
+<td>Limpieza y restauracion 104 monedas procedentes de excavaciones
+municipales</td>
+<td>11.978,00</td>
+<td>ESTUDIO ZARARTE CONSERVACION Y RESTAURACION (J56904931)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="qué-encuentra-la-línea-base">Qué encuentra la línea base</h2>
+<p>El <a href="linea_base.py">programa</a> agrupa por adjudicatario,
+tipo y servicio, por objeto parecido y por concentración, y marca los
+menores cercanos al umbral. Sobre esta cartera da 31 alertas: 3 de la
+categoría «A mismo adjudicatario, tipo y servicio», 1 de la categoría «B
+mismo adjudicatario y tipo», 1 de la categoría «C mismo servicio y
+objeto parecido», 22 de la categoría «E entre el 90 y el 100 % del
+umbral», 4 de la categoría «F concentración en un adjudicatario». Las
+dos semillas y los dos grupos reales salen en la categoría A o B, los
+grupos reales con el contrato de más de cada empresa dentro; el falso
+positivo, en la B (mismo adjudicatario y tipo, servicios distintos). Lo
+que la línea base no puede hacer es leer los objetos y decir que la
+cubierta y la acera no tienen nada que ver.</p>
+<p><a href="linea_base_taller.json">Resultado completo de la línea
+base</a></p>
+<footer>HARDMAN · El método como taller. Material preparado con ayuda de Claude (Anthropic). Casos públicos; los datos sintéticos se señalan en cada página.</footer>
+</body>
+</html>

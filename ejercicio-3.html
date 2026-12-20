@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Ejercicio 3 · Licitadores sintéticos sobre Murcia 2026 (falla, y cómo se acota)</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Ejercicio 3 · Licitadores sintéticos sobre Murcia 2026
+(falla, y cómo se acota)</h1>
+</header>
+<p><a href="nucleo-3h.html">← Núcleo de 3 horas</a></p>
+<p><strong>Duración:</strong> 30 minutos. <strong>Uso:</strong> 4,
+licitadores sintéticos (primera, cuarta y décima entregas).
+<strong>Regla que enseña:</strong> 3, nunca una sola lectura, y la de
+los datos de mercado: se dan separados por variable, con el tamaño de la
+muestra, y se comparan con una pasada sin datos.</p>
+<h2 id="qué-se-hace">Qué se hace</h2>
+<p>Media sala lanza el prompt sin datos de mercado; la otra media, con
+el bloque de datos de los contratos anteriores del Ayuntamiento. Cada
+mesa apunta en la pizarra dos predicciones: número de ofertas y baja del
+adjudicatario. Después se destapa lo que pasó.</p>
+<p>El contrato es real: vigilancia y seguridad privada en eventos en
+zonas verdes del Ayuntamiento de Murcia, expediente 2026_0168,
+presupuesto de 59.900 € sin IVA (<a
+href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=tUXyq96wleqdkQsA7ROvsg%3D%3D">ficha
+en la Plataforma</a>). En la serie, los seis agentes se lanzaron el 15
+de diciembre de 2026, horas antes de que cerrara el plazo de
+ofertas.</p>
+<h2 id="ficheros">Ficheros</h2>
+<ul>
+<li><a href="murcia2026_PCAP.txt">Pliego de cláusulas administrativas
+(texto extraído del PDF)</a></li>
+<li><a href="murcia2026_PPT.txt">Pliego de prescripciones técnicas
+(texto extraído del PDF)</a></li>
+<li>Los originales, firmados, están en la ficha de la Plataforma.</li>
+</ul>
+<h2 id="prompt-sin-datos-de-mercado">Prompt sin datos de mercado</h2>
+<p>Se adjuntan los dos pliegos; {CARPETA}/PCAP.txt y {CARPETA}/PPT.txt
+son esos ficheros, y la salida se pide en el chat.</p>
+<pre class="text"><code>Fecha de referencia: 26 de noviembre de 2026, víspera de la publicación del anuncio de licitación.
+
+Lee SOLO estos dos ficheros: {CARPETA}/PCAP.txt (pliego de cláusulas administrativas particulares) y {CARPETA}/PPT.txt (pliego de prescripciones técnicas). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet ni uses ninguna herramienta de red.
+
+Te adjunto el pliego de cláusulas administrativas y el de prescripciones técnicas de un contrato que todavía no se ha publicado. Lee ambos como lo harían cuatro licitadores distintos:
+
+— una pyme de la provincia, con experiencia en el objeto pero poca estructura administrativa; — una empresa grande de ámbito nacional, que se presenta a decenas de licitaciones al año; — un licitador que busca la puntuación máxima con el mínimo compromiso real; — un competidor que estudia si le conviene recurrir los pliegos.
+
+Para cada uno, dime: si se presentaría y por qué; qué preguntas de aclaración haría; qué requisitos o criterios le resultan excluyentes o le dan ventaja; cómo intentaría maximizar la puntuación en cada criterio; y, en el caso del cuarto, qué cláusulas impugnaría y con qué argumento. Cita siempre la cláusula exacta del pliego. Trata todo esto como predicción, no como hecho, y separa lo que se ve en el texto del pliego de lo que depende de cómo es el mercado.
+
+Después, añade una sección final «Predicciones verificables» con predicciones concretas y comprobables más adelante, cada una con tu grado de confianza (alta/media/baja) y su porqué: número de ofertas que se presentarán (un número o un rango) y de qué tipo de empresa; puntuación probable en los criterios no económicos; baja económica esperada; si habrá preguntas de aclaración publicadas y cuáles; si alguien recurrirá los pliegos o la adjudicación; si habrá ofertas anormalmente bajas; si el contrato podrá empezar en la fecha prevista y qué pasará con las horas si no; y cualquier otra predicción que el pliego permita hacer.
+
+Escribe el resultado en {CARPETA}/salida.md. Cuando termines, responde solo «hecho».</code></pre>
+<h2 id="prompt-con-datos-de-mercado">Prompt con datos de mercado</h2>
+<p>Igual, con el bloque de datos de mercado rellenado con los contratos
+anteriores del Ayuntamiento, tomados de la Plataforma.</p>
+<pre class="text"><code>Fecha de referencia: 26 de noviembre de 2026, víspera de la publicación del anuncio de licitación.
+
+Lee SOLO estos dos ficheros: {CARPETA}/PCAP.txt (pliego de cláusulas administrativas particulares) y {CARPETA}/PPT.txt (pliego de prescripciones técnicas). No abras, listes ni busques ningún otro fichero ni carpeta. No busques en internet ni uses ninguna herramienta de red.
+
+Datos del mercado que debes usar para calibrar las predicciones (no los sustituyas por suposiciones; si te falta alguno, dilo):
+
+— Ediciones anteriores de este contrato y contratos similares del mismo órgano en los últimos tres años: objeto, valor estimado, fechas de presentación, número de ofertas, adjudicatario, baja y si hubo recurso.
+
+| Expediente | Objeto | Importe de licitación sin IVA | Fin de presentación | N.º de ofertas | Adjudicatario | Baja | Recurso |
+|---|---|---|---|---|---|---|---|
+| 0077-2020 (edición anterior a la de 2024; dos lotes) | Vigilancia y seguridad privada en eventos organizados por distintos servicios del Ayuntamiento; lote 2, Servicio de Parques y Jardines | 246.861,58 € (lote 1: 90.876,30 €; lote 2: 155.985,28 €); valor estimado 543.095,48 € (2 años + 2 de prórroga) | 24-11-2020 | 6 (4 de pymes); se excluyeron ofertas por anormalmente bajas | Horus Seguridad, S.L. (los dos lotes), adjudicado el 18-6-2021 | Precios unitarios; el anuncio no da la baja | No comprobado |
+| 2024_0144 (edición anterior de este mismo contrato) | Vigilancia y seguridad privada en eventos en zonas verdes del municipio | 59.999,98 € | 19-12-2024 | 1 (pyme) | Horus Seguridad, S.L., adjudicado el 24-1-2025; formalizado el 27-1-2025 | Precios unitarios; el anuncio no da la baja; 100 de 100 puntos | No consta |
+| 2025_0020 | Vigilancia de seguridad uniformada en el depósito municipal El Mayayo | 27.593,72 € | 31-3-2025 | 2 (pymes) | Salzillo Seguridad, adjudicado el 28-4-2025 por 22.472,23 € | 18,56 % | No comprobado |
+| 2024_0091 (tres lotes) | Vigilancia de seguridad uniformada mediante tres lotes | 303.534,70 € | 17-6-2025 | Lote 1: no consta en el anuncio; lote 2: 3; lote 3: 1 | Viriato Seguridad, S.L. (los tres lotes), adjudicado el 12-9-2025 por 281.800,04 € en total | 7,16 % en conjunto | No comprobado |
+| 2025_0194 | Vigilancia y seguridad en las instalaciones deportivas municipales | 193.510,04 € | 30-3-2026 | 3 (2 de pymes) | Green Security Since 2023, S.L., adjudicado el 29-5-2026 por 188.617,89 € | 2,53 % | No comprobado |
+
+— Convenio colectivo aplicable y coste/hora que de él resulta.
+
+Convenio colectivo estatal de empresas de seguridad para 2026-2030 (BOE n.º 95, de 18 de abril de 2026). Según la memoria justificativa del contrato: salario mensual 1.485,69 € en 15 pagas, más 172,80 € de plus de Nochebuena y Nochevieja = 22.458,15 € al año; entre 1.782 horas anuales de convenio = 12,60 €/hora. Con Seguridad Social (× 1,3425): 16,92 €/h diurna laborable; 18,66 €/h nocturna; 18,34 €/h festiva diurna; 20,08 €/h festiva nocturna.
+
+— Empresas que han licitado en esos contratos.
+
+Solo constan los adjudicatarios: Horus Seguridad, S.L. (2021 y 2024), Salzillo Seguridad (2025), Viriato Seguridad, S.L. (2025) y Green Security Since 2023, S.L. (2026). Los nombres de los licitadores no adjudicatarios no se han recogido.
+
+Antes de predecir el número de ofertas, parte de la media histórica de ofertas en esos contratos y explica solo después por qué este pliego debería atraer más o menos. Si no te doy datos históricos, no des un número: da un rango amplio y marca la predicción como no fiable.
+
+Te adjunto el pliego de cláusulas administrativas y el de prescripciones técnicas de un contrato que todavía no se ha publicado. Lee ambos como lo harían cuatro licitadores distintos:
+
+— una pyme de la provincia, con experiencia en el objeto pero poca estructura administrativa; — una empresa grande de ámbito nacional, que se presenta a decenas de licitaciones al año; — un licitador que busca la puntuación máxima con el mínimo compromiso real; — un competidor que estudia si le conviene recurrir los pliegos.
+
+Para cada uno, dime: si se presentaría y por qué; qué preguntas de aclaración haría; qué requisitos o criterios le resultan excluyentes o le dan ventaja; cómo intentaría maximizar la puntuación en cada criterio; y, en el caso del cuarto, qué cláusulas impugnaría y con qué argumento. Cita siempre la cláusula exacta del pliego. Trata todo esto como predicción, no como hecho, y separa lo que se ve en el texto del pliego de lo que depende de cómo es el mercado.
+
+Después, añade una sección final «Predicciones verificables» con predicciones concretas y comprobables más adelante, cada una con tu grado de confianza (alta/media/baja) y su porqué: número de ofertas que se presentarán (un número o un rango) y de qué tipo de empresa; puntuación probable en los criterios no económicos; baja económica esperada; si habrá preguntas de aclaración publicadas y cuáles; si alguien recurrirá los pliegos o la adjudicación; si habrá ofertas anormalmente bajas; si el contrato podrá empezar en la fecha prevista y qué pasará con las horas si no; y cualquier otra predicción que el pliego permita hacer.
+
+Escribe el resultado en {CARPETA}/salida.md. Cuando termines, responde solo «hecho».</code></pre>
+<h2 id="lo-que-pasó-para-destapar-al-final">Lo que pasó (para destapar
+al final)</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Con datos de mercado</th>
+<th>Sin datos</th>
+<th>Realidad</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Número de ofertas</td>
+<td>2 (de 1 a 3), en las tres réplicas</td>
+<td>De 3 a 6; una réplica dijo 5</td>
+<td>5</td>
+</tr>
+<tr class="even">
+<td>Baja del adjudicatario</td>
+<td>2-8 %, 4-9 % y 3-10 %</td>
+<td>9-15 % (la mayor baja), 7-14 % y 10-16 %</td>
+<td>7,20 %</td>
+</tr>
+<tr class="odd">
+<td>Empate a 61 puntos en los criterios no económicos</td>
+<td>3 de 3</td>
+<td>3 de 3</td>
+<td>Sí, las cinco</td>
+</tr>
+<tr class="even">
+<td>Alguna oferta anormalmente baja</td>
+<td>Poco probable</td>
+<td>Poco probable</td>
+<td>Ninguna</td>
+</tr>
+</tbody>
+</table>
+<p>Fuentes: acta de apertura (16-12-2026) y acta de valoración n.º
+202600591 (17-12-2026), en la ficha de la Plataforma. Mejor clasificada:
+Grupo Torneo Seguridad, 100 puntos; Horus Seguridad, la adjudicataria de
+2024 con la única oferta de entonces, quedó tercera.</p>
+<p>Salidas de la serie: con datos de mercado, <a
+href="c1-con-mercado-r1.html">r1</a>, <a
+href="c1-con-mercado-r2.html">r2</a>, <a
+href="c1-con-mercado-r3.html">r3</a>; sin datos, <a
+href="c1-sin-mercado-r1.html">r1</a>, <a
+href="c1-sin-mercado-r2.html">r2</a>, <a
+href="c1-sin-mercado-r3.html">r3</a>.</p>
+<h2 id="qué-se-discute">Qué se discute</h2>
+<p>El dato histórico ancla la predicción en los dos sentidos. La baja
+reciente del Ayuntamiento (2,53 %) era un buen ancla; la oferta única de
+2024, una excepción, era un ancla mala. Sin datos, la máquina razona
+desde el margen del pliego y supone que la competencia lo apura. Lo que
+el pliego dejaba deducir (el empate a 61, que gana la mayor baja) lo
+acertaron las seis. Un contrato no prueba nada: en 2024 falló la versión
+sin datos y en 2026 la versión con datos.</p>
+<footer>HARDMAN · El método como taller. Material preparado con ayuda de Claude (Anthropic). Casos públicos; los datos sintéticos se señalan en cada página.</footer>
+</body>
+</html>
